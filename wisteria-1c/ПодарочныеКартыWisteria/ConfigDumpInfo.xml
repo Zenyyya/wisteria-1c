@@ -2,39 +2,48 @@
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
 	<ConfigVersions>
 		<Metadata name="Catalog.Номенклатура" id="f68bcad4-7106-4aba-8bab-2ed91a673666" configVersion="8134a4eb6a62051972c0ab851968d7dc317498cd"/>
+		<Metadata name="Catalog.Пользователи" id="3fb1d0be-1bb4-4ff8-b2e4-b422e4d89a95" configVersion="4bc024dca6e2cf34bfed0cdf1878b104a407a132"/>
 		<Metadata name="Catalog.СпособыОплаты" id="5307873c-5cba-4cb4-8e44-75569d53e023" configVersion="cd6cac0488cbadb9486e4358ca2fefd63917dc1a"/>
-		<Metadata name="CommonCommand.ПКВ_Администрирование" id="7516af49-f49f-4507-99b6-70ce51162bbd" configVersion="231b27c4a3020ccec8f499e9c85330b6299497a3"/>
-		<Metadata name="CommonCommand.ПКВ_Администрирование.CommandModule" id="7516af49-f49f-4507-99b6-70ce51162bbd.2" configVersion="f07ae3142f44d16153844f89e3889a3ba982d212"/>
-		<Metadata name="CommonCommand.ПКВ_КартыWisteria" id="0d75b96c-83f1-4c03-90d1-c04988d47ed9" configVersion="b54399463d5baab529f08cf1bddc10e0edb28a18"/>
-		<Metadata name="CommonCommand.ПКВ_КартыWisteria.CommandModule" id="0d75b96c-83f1-4c03-90d1-c04988d47ed9.2" configVersion="8e79e022234a17e0fb66362067482d54637fbc20"/>
-		<Metadata name="CommonForm.ПКВ_АдминкаПодарочныхКарт" id="46d138f8-a183-427e-be29-0c83e5fb4358" configVersion="ba7ea79dcd128e31f79307adb1d75afe1e34d1ad"/>
-		<Metadata name="CommonForm.ПКВ_АдминкаПодарочныхКарт.Form" id="46d138f8-a183-427e-be29-0c83e5fb4358.0" configVersion="2c13be53831a3ad28248f8f4af1bc80e195ec474"/>
-		<Metadata name="CommonForm.ПКВ_НезавершённыеОперации" id="73753e35-bdeb-4f96-9f3b-3853590bab3d" configVersion="449c1f3cc411012342a48ce08567383b6dff1885"/>
-		<Metadata name="CommonForm.ПКВ_НезавершённыеОперации.Form" id="73753e35-bdeb-4f96-9f3b-3853590bab3d.0" configVersion="62c6fc6111fb6d9d6696d315f70548a64a3279a6"/>
-		<Metadata name="CommonForm.ПКВ_ПодарочныеКартыРаздел" id="b570ee8c-e437-4d95-b482-8a097ca7e39e" configVersion="cd71e9309edf94c4f4b61ce83d13db7ce859702e"/>
-		<Metadata name="CommonForm.ПКВ_ПодарочныеКартыРаздел.Form" id="b570ee8c-e437-4d95-b482-8a097ca7e39e.0" configVersion="1c2f653315a5830c87293f1ec6b0e12bcfc2fba2"/>
-		<Metadata name="CommonForm.ПКВ_ФормаВводаКодаSMS" id="b18b6cbf-e140-4929-96ef-6b01fbfde1c6" configVersion="1424fce974b4dbea05b7f60e0474ace5f92d820e"/>
-		<Metadata name="CommonForm.ПКВ_ФормаВводаКодаSMS.Form" id="b18b6cbf-e140-4929-96ef-6b01fbfde1c6.0" configVersion="b2f8feb4ee3aa094d7ead0a9bb7e747f5e853a7a"/>
-		<Metadata name="CommonForm.ПКВ_ФормаВозвратНаКарты" id="23aeef8c-6555-4bd1-ad1a-cb421ae18c33" configVersion="5b636b0876f5aa53e857c34de99f0f1d410e402c"/>
-		<Metadata name="CommonForm.ПКВ_ФормаВозвратНаКарты.Form" id="23aeef8c-6555-4bd1-ad1a-cb421ae18c33.0" configVersion="671968d76dc6b91c420cd682c595679edbe1147f"/>
-		<Metadata name="CommonForm.ПКВ_ФормаКассираАдмин" id="45946641-7854-4a16-9659-57d36bec0519" configVersion="14b254735157ace04bbdf383697d8f3ed8622fd3"/>
-		<Metadata name="CommonForm.ПКВ_ФормаКассираАдмин.Form" id="45946641-7854-4a16-9659-57d36bec0519.0" configVersion="78494f4e1d4577d755a31eee8844d94cc9c09d58"/>
-		<Metadata name="CommonForm.ПКВ_ФормаПривязкаВладельца" id="b8aa9de2-9eea-41b4-963f-d6bb5c86c03f" configVersion="cf1e18cae40ac4d5f5f755cd0f0ddd321ad93852"/>
-		<Metadata name="CommonForm.ПКВ_ФормаПривязкаВладельца.Form" id="b8aa9de2-9eea-41b4-963f-d6bb5c86c03f.0" configVersion="c6e36e61930a88cabc31dc72d6ea9942781efb7e"/>
-		<Metadata name="CommonForm.ПКВ_ФормаПросмотрКарты" id="68c8fbd4-12ec-4447-b02d-372d0518b1b7" configVersion="2aa878a4fe8fcc7250a65c28224cf8c062e3c5c6"/>
-		<Metadata name="CommonForm.ПКВ_ФормаПросмотрКарты.Form" id="68c8fbd4-12ec-4447-b02d-372d0518b1b7.0" configVersion="8112fcd953410981acbb1630824f5d9b7184d319"/>
-		<Metadata name="CommonForm.ПКВ_ФормаСписание" id="495f9400-b102-459e-9087-8b24dad2681b" configVersion="7a8952185b7c75ac1dfa7c34acd03bacffa44554"/>
-		<Metadata name="CommonForm.ПКВ_ФормаСписание.Form" id="495f9400-b102-459e-9087-8b24dad2681b.0" configVersion="ce8a88e0a216beda6bd92dc4e4c662260e645414"/>
+		<Metadata name="CommonCommand.ПКВ_Администрирование" id="7516af49-f49f-4507-99b6-70ce51162bbd" configVersion="76a9818336346493891ed33b9ddae0e2cc00cd4e"/>
+		<Metadata name="CommonCommand.ПКВ_Администрирование.CommandModule" id="7516af49-f49f-4507-99b6-70ce51162bbd.2" configVersion="1f75e488e10bedf2eae1989f88972c7d2b5f56a2"/>
+		<Metadata name="CommonCommand.ПКВ_КартыWisteria" id="0d75b96c-83f1-4c03-90d1-c04988d47ed9" configVersion="e40e741e8e67e2a152b4f51a8a32d2d509f805d3"/>
+		<Metadata name="CommonCommand.ПКВ_КартыWisteria.CommandModule" id="0d75b96c-83f1-4c03-90d1-c04988d47ed9.2" configVersion="2503c2847bf41e9c4fedd7f9ab2c1275e43b5eb8"/>
+		<Metadata name="CommonForm.ПКВ_АдминкаПодарочныхКарт" id="46d138f8-a183-427e-be29-0c83e5fb4358" configVersion="76ad21b115b69ad7fc4e35fbbb67d84de4eba79c"/>
+		<Metadata name="CommonForm.ПКВ_АдминкаПодарочныхКарт.Form" id="46d138f8-a183-427e-be29-0c83e5fb4358.0" configVersion="30599bd524140c51f50b42c5c2f18d113b959743"/>
+		<Metadata name="CommonForm.ПКВ_НезавершённыеОперации" id="73753e35-bdeb-4f96-9f3b-3853590bab3d" configVersion="a09e1e78b0666c87ebaef20eed54e8224a8e915c"/>
+		<Metadata name="CommonForm.ПКВ_НезавершённыеОперации.Form" id="73753e35-bdeb-4f96-9f3b-3853590bab3d.0" configVersion="fcc03b53b2d1b003b598f26b3cdd381d3b8a4446"/>
+		<Metadata name="CommonForm.ПКВ_ПодарочныеКартыРаздел" id="b570ee8c-e437-4d95-b482-8a097ca7e39e" configVersion="82ccab197c2631775fa07ba78af6683dbc770087"/>
+		<Metadata name="CommonForm.ПКВ_ПодарочныеКартыРаздел.Form" id="b570ee8c-e437-4d95-b482-8a097ca7e39e.0" configVersion="41a584fce49d0b4a113bfd5331704227712143a5"/>
+		<Metadata name="CommonForm.ПКВ_ФормаВозвратНаКартыНовая" id="7bd060d0-42ac-45ef-be4a-64633c0038b7" configVersion="349692460ac6819647a13c4239dbd2d5ab20f9ae"/>
+		<Metadata name="CommonForm.ПКВ_ФормаВозвратНаКартыНовая.Form" id="7bd060d0-42ac-45ef-be4a-64633c0038b7.0" configVersion="e713723c8b3f547e4f5ea2bf051830baff5bd526"/>
+		<Metadata name="CommonForm.ПКВ_ФормаКартыЗаказа" id="07b87c66-bd22-4bfb-bc17-63bf81ae31e3" configVersion="74ed574f74e758dca08cfd0e4ee2020bc56c470e"/>
+		<Metadata name="CommonForm.ПКВ_ФормаКартыЗаказа.Form" id="07b87c66-bd22-4bfb-bc17-63bf81ae31e3.0" configVersion="ed112cabbe57d6c4fba507a58f067760c9959007"/>
+		<Metadata name="CommonForm.ПКВ_ФормаПривязкаВладельцаНовая" id="c4bd7d35-1ae9-4394-835f-bdb99f7f38c9" configVersion="06794a530970c8318b075a267660bca6c37fcfa7"/>
+		<Metadata name="CommonForm.ПКВ_ФормаПривязкаВладельцаНовая.Form" id="c4bd7d35-1ae9-4394-835f-bdb99f7f38c9.0" configVersion="16c399833e7d9b79e0abe73243b126b45517dbbe"/>
+		<Metadata name="CommonForm.ПКВ_ФормаПросмотрКартыНовая" id="9c86b7ba-0310-44a6-a8c7-6f89077f9ddf" configVersion="2664f49aed41613cf36bbeb672d8f62797a9d950"/>
+		<Metadata name="CommonForm.ПКВ_ФормаПросмотрКартыНовая.Form" id="9c86b7ba-0310-44a6-a8c7-6f89077f9ddf.0" configVersion="9fd4868daf74f10bd30335220b54018f27c96b93"/>
+		<Metadata name="CommonForm.ПКВ_ФормаСообщения" id="d6a1a998-6ffa-423d-87d6-06592b75bde9" configVersion="a1dd543a11ccfd99b7c3c4bb98fa8269182e3342"/>
+		<Metadata name="CommonForm.ПКВ_ФормаСообщения.Form" id="d6a1a998-6ffa-423d-87d6-06592b75bde9.0" configVersion="2c01a42c4f4043430abeb42a083a5e291eb9181b"/>
+		<Metadata name="CommonForm.ПКВ_ФормаСписаниеНовая" id="7c6e7b91-ffd1-469a-a4bc-70b174d281b9" configVersion="79cb852a96f20847765673b0b02e1f7164730764"/>
+		<Metadata name="CommonForm.ПКВ_ФормаСписаниеНовая.Form" id="7c6e7b91-ffd1-469a-a4bc-70b174d281b9.0" configVersion="de644b4853b95a07850af707dfc67dbcd77995a9"/>
+		<Metadata name="CommonForm.ПКВ_ФормаЦифровогоВвода" id="cc3e77f8-c842-45f0-94bf-7c75732ddfad" configVersion="6369aeea2b60b88cbc697af4be03bd8a369cd5a6"/>
+		<Metadata name="CommonForm.ПКВ_ФормаЦифровогоВвода.Form" id="cc3e77f8-c842-45f0-94bf-7c75732ddfad.0" configVersion="324f2a457c047cb7b26e0264a0b6006ceb8d6fab"/>
 		<Metadata name="CommonModule.ОбщегоНазначенияРМКПереопределяемый" id="ff2d98c6-273e-4f00-b48f-49e54a6e2ad6" configVersion="fa9e1d81e5705ea4a5074f082845668a15bcd769"/>
-		<Metadata name="CommonModule.ОбщегоНазначенияРМКПереопределяемый.Module" id="ff2d98c6-273e-4f00-b48f-49e54a6e2ad6.0" configVersion="b26b4a5a2e7d8396a5e445af969793175e4abf1a"/>
+		<Metadata name="CommonModule.ОбщегоНазначенияРМКПереопределяемый.Module" id="ff2d98c6-273e-4f00-b48f-49e54a6e2ad6.0" configVersion="2406e9d78a73ddcae43987a5108b458c2e26d42d"/>
 		<Metadata name="CommonModule.ПКВ_КоннекторHTTP" id="23e93109-dfcd-4d44-8376-563706f000c6" configVersion="70d25d49bc860078da7167f64910a33cf39d6043"/>
-		<Metadata name="CommonModule.ПКВ_КоннекторHTTP.Module" id="23e93109-dfcd-4d44-8376-563706f000c6.0" configVersion="fbdbd1d31d978fc3f64c2278e6669da9445da3ec"/>
+		<Metadata name="CommonModule.ПКВ_КоннекторHTTP.Module" id="23e93109-dfcd-4d44-8376-563706f000c6.0" configVersion="ffd8f5a92529a77effa9c58325fb5ede1c12bb7d"/>
 		<Metadata name="CommonModule.ПКВ_НезавершённыеОперацииСервер" id="14ccf61d-2b5a-44ad-9b10-a36b436a8fdf" configVersion="18e53729e883b5821cd0464fe2cb3d6ca6e3dbbe"/>
-		<Metadata name="CommonModule.ПКВ_НезавершённыеОперацииСервер.Module" id="14ccf61d-2b5a-44ad-9b10-a36b436a8fdf.0" configVersion="231c0cf2f690479e1ee1cb25f1ce4fade9572d17"/>
+		<Metadata name="CommonModule.ПКВ_НезавершённыеОперацииСервер.Module" id="14ccf61d-2b5a-44ad-9b10-a36b436a8fdf.0" configVersion="83f79c50c9320321e48ceb1b939fa1a8c71808dc"/>
 		<Metadata name="CommonModule.ПКВ_ПодарочныеКартыAPI" id="8e43d847-0371-412d-ae60-d545969bb084" configVersion="3ec4d8a22da07526d7ba0ec492d2426fc97ba6b7"/>
-		<Metadata name="CommonModule.ПКВ_ПодарочныеКартыAPI.Module" id="8e43d847-0371-412d-ae60-d545969bb084.0" configVersion="6a027de3b6a9530783d4150920313aafe66afe4f"/>
+		<Metadata name="CommonModule.ПКВ_ПодарочныеКартыAPI.Module" id="8e43d847-0371-412d-ae60-d545969bb084.0" configVersion="ef0e532edbd82a7e427abbdc1c18a86cfa34b246"/>
+		<Metadata name="CommonModule.ПКВ_ПодарочныеКартыКлиентСервер" id="2006a35a-c773-4a9f-ab00-ec49997749e6" configVersion="a7a61ea99fe6506b61243055df039dee2c683a01"/>
+		<Metadata name="CommonModule.ПКВ_ПодарочныеКартыКлиентСервер.Module" id="2006a35a-c773-4a9f-ab00-ec49997749e6.0" configVersion="44215384af6ec792b7b59ebaaf324a120dc87b52"/>
 		<Metadata name="CommonModule.ПКВ_СканированиеКлиент" id="925ace0a-1df9-4cf5-8500-cfe73bea5ca9" configVersion="c46091a16b1b856ca996de5826289db20d85eeee"/>
-		<Metadata name="CommonModule.ПКВ_СканированиеКлиент.Module" id="925ace0a-1df9-4cf5-8500-cfe73bea5ca9.0" configVersion="4438e997a71748e5e4d0181697552f2d6446d035"/>
+		<Metadata name="CommonModule.ПКВ_СканированиеКлиент.Module" id="925ace0a-1df9-4cf5-8500-cfe73bea5ca9.0" configVersion="b91e37c9a1ab2b9fe2cf812aa5f75547b727050e"/>
+		<Metadata name="CommonModule.ПКВ_СообщенияКлиент" id="8d8f56c9-f2aa-4f1b-afbb-d13e0ea91805" configVersion="26f65479a759b71fe91d6838a6a68a891a64aa04"/>
+		<Metadata name="CommonModule.ПКВ_СообщенияКлиент.Module" id="8d8f56c9-f2aa-4f1b-afbb-d13e0ea91805.0" configVersion="5ff14a23238d3d9ded2d38bc34fad42eb3da87d6"/>
+		<Metadata name="CommonModule.ПКВ_ЦифровойВводКлиент" id="116f38de-47c8-42f0-bc9b-c78c23b3886a" configVersion="96173d3982ac58add21c639b38e18d65923e043b"/>
+		<Metadata name="CommonModule.ПКВ_ЦифровойВводКлиент.Module" id="116f38de-47c8-42f0-bc9b-c78c23b3886a.0" configVersion="30f091aaa004155430b02c648363238895df13b7"/>
 		<Metadata name="CommonPicture.Cancel" id="f4996141-5bc3-47ef-9afe-cc69c58efd55" configVersion="1d1645ac55143c5032d3fd4bb3f2ac35f9bedd6b"/>
 		<Metadata name="CommonPicture.ClosingX" id="c833831d-6df6-4cbc-93ef-56e583fac085" configVersion="e620aa3dbd644f8ae02ded6940a082c7e7ddc60d"/>
 		<Metadata name="CommonPicture.ESC" id="e380895f-6cfb-455f-9f1c-f729d60938df" configVersion="2db2cd7d6b684e24aca667f74e84f27c735bfcdc"/>
@@ -49,6 +58,9 @@
 		<Metadata name="CommonPicture.ЗакрытьДанныеПокупателя" id="ec053edf-d643-4fef-8ecf-2184359cb91b" configVersion="a086cd6b763c1fca8f05aae99d65b353437b0bd6"/>
 		<Metadata name="CommonPicture.ЗакрытьСмену" id="06d1b6ad-8714-4579-849f-261f1fbc30b9" configVersion="108e774e345088373e3e7fb64c7f05dbcf48c642"/>
 		<Metadata name="CommonPicture.ИзбранныеТоварыРМК" id="de82f980-c496-4814-b3be-ba8196cc6614" configVersion="6b5706041e801ddb03d6169e29c40270e278ee1d"/>
+		<Metadata name="CommonPicture.КОплате" id="0ae14c13-633e-4d15-9601-2351c4e77638" configVersion="527f2d4134a7f3f05f7c5735a7bb915772576985"/>
+		<Metadata name="CommonPicture.КОтгрузке" id="2225109c-4894-4f88-94c9-40c82ffe0099" configVersion="25c07582b5a90f2fc2e349f9090ae185c0b18068"/>
+		<Metadata name="CommonPicture.КоллекцияФлаги" id="5daa16f6-9e43-44d4-af3c-2d83a51c314c" configVersion="c5c7090ae947de72db9128b71de8e765566e3673"/>
 		<Metadata name="CommonPicture.КонтактнаяИнформацияТелефонУНФ" id="572e97cd-80dc-4aed-a96b-2b5e6a370a60" configVersion="5209bb515060d4fd4720e168f651a734bfede99e"/>
 		<Metadata name="CommonPicture.КонтактнаяИнформацияЭлПочта" id="fc9ae0f2-0b7d-490f-b2c0-5b1370c2240e" configVersion="1feac86bbca38b3f8157bae5ea4ecc64867cd22e"/>
 		<Metadata name="CommonPicture.Набор" id="68264282-228d-4af9-b205-b8a3a42ac37b" configVersion="6c511bc72dfd5ce94638af001fe394d0e924ebfc"/>
@@ -56,8 +68,11 @@
 		<Metadata name="CommonPicture.НайтиВЧеке" id="536a4876-0c69-4d02-8a35-a814752e63d6" configVersion="53f311193a227832cf4537398e7f57fe6fbddca9"/>
 		<Metadata name="CommonPicture.НайтиКарту" id="69b5c52b-7add-45e2-8fea-a04be7028c2a" configVersion="1220389f7ce259dfc368aa655ee33d89e8a29957"/>
 		<Metadata name="CommonPicture.НастройкиТарированияВесов" id="52e8d360-1055-494c-ad37-af0e7574bbc9" configVersion="9c8c21fea8b42aa36add6f9b2fcaa93107e0126a"/>
+		<Metadata name="CommonPicture.Органайзер" id="b2f2ff1c-55db-43ee-bc2b-b68f81cd64db" configVersion="c92e2e198fc0bfbb6b6249285742ce0647f6f3b4"/>
+		<Metadata name="CommonPicture.ОтправитьЭлектронноеПисьмо" id="0c5f9f4d-e8bc-4815-a465-41eda2294077" configVersion="bd40b392cf73b92214733fc2858558e5827e2c90"/>
 		<Metadata name="CommonPicture.ПереходДомойРМК" id="65c8e110-9bf1-40b2-a074-9b013ae0f109" configVersion="17de12d08ff56aaa00e6105caf5064158e551b6d"/>
 		<Metadata name="CommonPicture.ПечатьТоварногоЧека" id="c0ba7bff-51c7-4e1d-9cb3-f7a939dfbeff" configVersion="9f3b3ec22c9cdaa70f868fc47587b45a141389c1"/>
+		<Metadata name="CommonPicture.ПодчиненныеЭлементы" id="1ad43e27-7eb4-4063-9933-8135bbb409c2" configVersion="81d6cea8aea89e50887a79dc57c5c042761ec78f"/>
 		<Metadata name="CommonPicture.РМКАктивныйВыбор" id="b440492c-f36a-4ff3-a022-d306dc22fd54" configVersion="6e4aeaf31f1fb0110333db6d0a463c0e0e907207"/>
 		<Metadata name="CommonPicture.РМКВесы" id="eb78cf79-9e87-414a-858c-65fafa3b03c6" configVersion="b3f91b085e82629dab72b86c35a38bbf306152bd"/>
 		<Metadata name="CommonPicture.РМКГиря" id="d15a793e-362c-4f2a-9e97-af350418ed5e" configVersion="5d3700eec5d1aec4a6ded530fb4b9fc8b9ac33cf"/>
@@ -72,11 +87,16 @@
 		<Metadata name="CommonPicture.РМКУдалитьВсеВидыОплаты" id="4bf72819-6c78-4bd2-a89c-266fb25c84b6" configVersion="fd76aced35a488c0f03afa771291936ad224c4c1"/>
 		<Metadata name="CommonPicture.РМКЦифроваяПанель" id="f63472bb-180c-474c-b1da-82b262321ff0" configVersion="cb7b56f6eb6294420332f6f74a1a7272237dbe57"/>
 		<Metadata name="CommonPicture.РМКЭлектроннаяПочта" id="c12ae422-445b-4a36-ac8f-37576232742a" configVersion="ae44dec2a271b5ccca913eb99b9d7bc958fa7c0c"/>
+		<Metadata name="CommonPicture.СвернутьПравуюПанель" id="1423186e-2a6b-4664-a642-7e6b1cbca84b" configVersion="6d83a578dcdf6d893482b04b5734f234b5c95e81"/>
+		<Metadata name="CommonPicture.Скачать" id="23f3fb2d-2cbb-4bd8-8bac-df74abe98f9e" configVersion="848e6e7ce508e782a629f74b3ee63260477721d4"/>
 		<Metadata name="CommonPicture.СозданиеКартыЗеленый" id="3ae9d631-7502-42b2-a946-23bd8938351e" configVersion="b4c0081fac98a8fa22dc50185d20c708089bc27a"/>
+		<Metadata name="CommonPicture.СостояниеЗаказа" id="0105e70a-4bee-40d8-a8ac-d1a05fc7a8e6" configVersion="370cf18a1e0b5ad8fb7c080bbec3f8782efb14df"/>
+		<Metadata name="CommonPicture.СостояниеОригиналаПервичногоДокументаОригиналНеПолучен" id="e7422392-f24c-4d27-b082-ebd5aeefb306" configVersion="8298947325a2a8a36d98e85f04d16e6d562074be"/>
+		<Metadata name="CommonPicture.СтатусыСерийНоменклатуры" id="b313f20f-2ae6-491a-b0c3-6c480a847ff2" configVersion="bcdfabf759ee9c3f0db98e46618bb739e57206e7"/>
 		<Metadata name="CommonPicture.СтатусыУказанияСерий" id="4aea27b2-18cb-4e5c-a7d6-3fb14e5b6db9" configVersion="aaa07d5f1c0e1544f75e1999923128fa81d065ea"/>
 		<Metadata name="CommonPicture.СтрелкаВлевоРМК" id="35fc5d09-f108-450f-b51b-d52d0cf4fd57" configVersion="1bd1d77bb6f4afcf07c7d4fe2b950b3e06a17433"/>
 		<Metadata name="CommonPicture.СтрелкаВправоРМК" id="3e5c2642-26f3-4305-b370-551ec6f4397e" configVersion="b18f6f26556cf750cd69d8a5537f3d79bb375b58"/>
-		<Metadata name="Configuration.ПодарочныеКартыWisteria" id="61def144-7854-469e-8264-7e85525e167b" configVersion="7bb2b87466ac40192ee31922bd77a56aaf98f7ba"/>
+		<Metadata name="Configuration.ПодарочныеКартыWisteria" id="61def144-7854-469e-8264-7e85525e167b" configVersion="a7f991ce6d878f275d4f76ddf2f0d1e6765cf279"/>
 		<Metadata name="Constant.ПКВ_АдресAPI" id="3dd6c883-1864-4e34-bb5f-3c573350617e" configVersion="754cb7302381acc8b9e3bcd647861b4d93583ee5"/>
 		<Metadata name="Constant.ПКВ_ИспользоватьОбмен" id="b35f0dca-8e0a-4922-9a1f-1464b44d5c1a" configVersion="79b63820537e5fbd4acb7bd16f3b977fc6416470"/>
 		<Metadata name="Constant.ПКВ_КлючQR" id="d87f29b6-4393-4de8-bdb3-7327f23c2e1a" configVersion="322dad10568b67b99db4768de6ef5097d7c7cfcc"/>
@@ -84,7 +104,10 @@
 		<Metadata name="Constant.ПКВ_НоменклатураЭлектроннаяКарта" id="38b60997-1760-4918-a8a5-fd86595c15c2" configVersion="08661167437623d0815d3b40e55159e1d81de8f8"/>
 		<Metadata name="Constant.ПКВ_НоминалМаксимум" id="7bc3ed43-cb24-4d66-a4dc-28ebff0e9696" configVersion="76efc1bb1b9e3f82734b9261a8f08f10fd06c532"/>
 		<Metadata name="Constant.ПКВ_НоминалМинимум" id="062210e5-2050-4a5d-912c-16c9f63f72d7" configVersion="06fa17c438015c892f7b7c971126baa1b5cdee7a"/>
-		<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты" id="8ae2bcd5-f2af-42d5-b673-cfb260fc1b47" configVersion="937d606d37ee24342088742d90e9da3e1a2e8a2f">
+		<Metadata name="Constant.ПКВ_РазрешитьПодарок" id="2d75df66-453b-4b4e-a380-8d4ec5359e05" configVersion="4673d06cfbb0d28a8c06aef1667a5d7fc44f8810"/>
+		<Metadata name="Constant.ПКВ_РазрешитьЭлектронные" id="fb6fdfde-0aad-4d85-bf9f-145aca31c289" configVersion="09af400b8b16dea5e1aac3bcc5fc7af69c26748c"/>
+		<Metadata name="Constant.ПКВ_ХэшПароляАдминистратора" id="f3240715-8213-43a6-a1e1-b12209e5d9e5" configVersion="045071423c0041c41b69fd8f7c752937f5526b17"/>
+		<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты" id="8ae2bcd5-f2af-42d5-b673-cfb260fc1b47" configVersion="2fdc9a4136076912eb4c99add6e8e8abecead57e">
 			<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты.Attribute.ПКВ_ТелефонОтправителя" id="0fb19442-2c2d-47d3-bbfd-dbda276637d7"/>
 			<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты.Attribute.ПКВ_ТипКарты" id="10fb10c1-6afc-411d-8e9f-2a9e850dab6a"/>
 			<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты.Attribute.ПКВ_СписокДизайнов" id="18e96b74-6597-427a-be7f-cf8f125a5b09"/>
@@ -98,19 +121,52 @@
 			<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты.Attribute.ПКВ_Номинал" id="ecfbf7ce-0a46-416c-b89f-92e47bf3c725"/>
 			<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты.Attribute.ПКВ_НоминалМаксимум" id="f62b154d-1c60-4a55-89c1-e8bab8e3f561"/>
 		</Metadata>
-		<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты.Form.ФормаРегистрацииКарты" id="2e3cdf83-d1d9-493c-9f98-51603c3827b7" configVersion="a96e0484dd48470f1b2b45449ac73c421688acbf"/>
-		<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты.Form.ФормаРегистрацииКарты.Form" id="2e3cdf83-d1d9-493c-9f98-51603c3827b7.0" configVersion="442c5a35b5ffc885baa5b9639c642584f63ec90a"/>
+		<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты.Form.ФормаРегистрацииКартыНовая" id="df7e47cd-d7c0-4680-8ff4-7e7676ea5826" configVersion="85b5b35c21d59c4b2563ed8cd825dc5d84b94b22"/>
+		<Metadata name="DataProcessor.ПКВ_ПодарочныеКарты.Form.ФормаРегистрацииКартыНовая.Form" id="df7e47cd-d7c0-4680-8ff4-7e7676ea5826.0" configVersion="ed12fafac967dd8b961b459b8ae759aadd8fa47a"/>
 		<Metadata name="DataProcessor.РабочееМестоКассира" id="caf4404a-3777-4252-b9db-b211fde3621b" configVersion="d1be33a4dbdb5c5a40445ebe30ee1b1912b445bf"/>
 		<Metadata name="DataProcessor.РабочееМестоКассира.Form.ФормаРМК" id="b4920609-121e-4c2f-b729-9612b1daf644" configVersion="0688f3bc0ecde86e4371fa0120d47c309d08d6ad"/>
-		<Metadata name="DataProcessor.РабочееМестоКассира.Form.ФормаРМК.Form" id="b4920609-121e-4c2f-b729-9612b1daf644.0" configVersion="9c381f93408415900cbe71426ef7803bdcc55959"/>
+		<Metadata name="DataProcessor.РабочееМестоКассира.Form.ФормаРМК.Form" id="b4920609-121e-4c2f-b729-9612b1daf644.0" configVersion="33ebe0380f0af309f910f2d84579ba42881edd1a"/>
+		<Metadata name="Document.ЗаказПокупателя" id="8e874787-3cbc-4e5d-901f-6e2e292586a8" configVersion="79af24d8ec799d2234cf7a858a2dd372c77ae704"/>
+		<Metadata name="Document.ЗаказПокупателя.Form.ФормаДокумента" id="701ed4d4-2ce7-46a4-baac-d77dbb96d00d" configVersion="5c4b1792e77c57e18f2e374b1612e0a246da17ea"/>
+		<Metadata name="Document.ЗаказПокупателя.Form.ФормаДокумента.Form" id="701ed4d4-2ce7-46a4-baac-d77dbb96d00d.0" configVersion="cf7475c3c7c0375488b7aed3d23e8098f90805c4"/>
+		<Metadata name="Document.ЗаказПокупателя.ObjectModule" id="8e874787-3cbc-4e5d-901f-6e2e292586a8.0" configVersion="8094b16ca73960a75a191852c8dfb3d99b0573ae"/>
 		<Metadata name="Document.ЧекККМ" id="495b8e28-6133-40cc-a39b-47e42b5ac33f" configVersion="9d913d1115dde61801000e13728be0226c42655f"/>
 		<Metadata name="Document.ЧекККМ.Form.ФормаДокумента" id="c2987610-c715-4684-aafd-0bbb440ec8e7" configVersion="cf4bdc4a661c99b25148e597a1f6d8d8b0008646"/>
-		<Metadata name="Document.ЧекККМ.Form.ФормаДокумента.Form" id="c2987610-c715-4684-aafd-0bbb440ec8e7.0" configVersion="616e83736d006f98c77ad20d6941af00c53dbca3"/>
-		<Metadata name="Document.ЧекККМ.ManagerModule" id="495b8e28-6133-40cc-a39b-47e42b5ac33f.2" configVersion="526cdb705a5eebf5d1a6ff876bac2d7c1c69d18d"/>
+		<Metadata name="Document.ЧекККМ.Form.ФормаДокумента.Form" id="c2987610-c715-4684-aafd-0bbb440ec8e7.0" configVersion="aa10fbcb16a08c3c2327da39ad0ae2f7b8628fba"/>
+		<Metadata name="Document.ЧекККМ.ManagerModule" id="495b8e28-6133-40cc-a39b-47e42b5ac33f.2" configVersion="49f762c9e59eabbc20676989519c06a539f7913f"/>
 		<Metadata name="Document.ЧекККМВозврат" id="9013cf4b-5d60-4624-abef-c9d3a11868e5" configVersion="f9395018e82c722a62d513f8254886149214cb4c"/>
+		<Metadata name="Enum.ВариантыЗавершенияЗаказа" id="e52360a6-a900-40c5-b27e-f3c3a19e39cd" configVersion="5d5180969ca813ff1585d28b10ec62ab781c6b0d">
+			<Metadata name="Enum.ВариантыЗавершенияЗаказа.EnumValue.Успешно" id="5c9aefe9-6d49-4fc9-a7d5-faa3b430eb07"/>
+			<Metadata name="Enum.ВариантыЗавершенияЗаказа.EnumValue.Отменен" id="94aae648-b251-49d5-8644-9d103e7d0d5d"/>
+		</Metadata>
+		<Metadata name="Enum.СервисыДоставки" id="d092c810-29bb-47f1-b246-2e142d3dbb19" configVersion="903b99ed71af180aeb8a9d2c1ad5bb87de16dfba">
+			<Metadata name="Enum.СервисыДоставки.EnumValue.Сервис1СКурьерика" id="15a9aeaa-9376-4427-b330-42778f4f6694"/>
+			<Metadata name="Enum.СервисыДоставки.EnumValue.Сервис1СДоставка" id="1ecd8eae-b9d1-4572-8a2d-67faa5b6609a"/>
+			<Metadata name="Enum.СервисыДоставки.EnumValue.Сервис1СКурьер" id="6954d8f2-7870-44b7-ad93-02bdc76a4061"/>
+			<Metadata name="Enum.СервисыДоставки.EnumValue.ЯндексДоставка" id="82ad582b-072d-496b-a6d0-b0a560ee6cc7"/>
+			<Metadata name="Enum.СервисыДоставки.EnumValue.Сервис1ССДЭК" id="b1a32d84-fefe-4ef1-9812-d8779f340454"/>
+		</Metadata>
+		<Metadata name="Enum.СпособыДоставки" id="02c8658b-c4ed-4e77-9058-a3944d55a163" configVersion="b30869fca97d0334439d549cc61f42c009364abc">
+			<Metadata name="Enum.СпособыДоставки.EnumValue.Самовывоз" id="2d08b50f-9423-4775-90fb-1e82a1f0342e"/>
+			<Metadata name="Enum.СпособыДоставки.EnumValue.Курьер" id="9150af24-4ade-4d1c-8326-3f1e04b571bd"/>
+			<Metadata name="Enum.СпособыДоставки.EnumValue.ПунктВыдачи" id="c239647a-c6c1-4541-8c06-9cb8ec0dc8c4"/>
+			<Metadata name="Enum.СпособыДоставки.EnumValue.Почта" id="df0dde7b-7a6d-4280-8155-d5b965791b5d"/>
+		</Metadata>
 		<Metadata name="Enum.ТипыДенежныхСредств" id="5382635d-f4ad-487b-ab52-cdbd7eeed046" configVersion="daa117c1b7fab20e922eee3cfcdb67b195dd2022">
 			<Metadata name="Enum.ТипыДенежныхСредств.EnumValue.Наличные" id="2298383c-99f5-4a4d-9eac-618782ce71e1"/>
 			<Metadata name="Enum.ТипыДенежныхСредств.EnumValue.Безналичные" id="8029afd9-5c2d-48d1-a9a5-50abeb97dc2b"/>
+		</Metadata>
+		<Metadata name="Enum.ТипыДокументовЭДО" id="e331d75f-ea0c-40a7-aa87-d29a993daf36" configVersion="ad6634565d0266cb62225c2d44d64c566dd3d1d6">
+			<Metadata name="Enum.ТипыДокументовЭДО.EnumValue.ОтветНаЗаказ" id="16c28e5a-3ffa-4d6d-be19-1acdcc5744ec"/>
+			<Metadata name="Enum.ТипыДокументовЭДО.EnumValue.СчетНаОплату" id="afa33ca8-f74e-4b4e-b0ba-9a818a803087"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ПКВ_КартыЗаказов" id="9c329a42-0670-4ca7-9bd4-9de34468c1f9" configVersion="c10abef19bd6aa84e81b67989a2d2388f2c46aeb">
+			<Metadata name="InformationRegister.ПКВ_КартыЗаказов.Dimension.Заказ" id="4f98bf7c-b459-4751-935f-c8c552edc22a"/>
+			<Metadata name="InformationRegister.ПКВ_КартыЗаказов.Dimension.ИдентификаторСтроки" id="6292c6af-cc41-4d1c-9ffa-2f49b23f6990"/>
+			<Metadata name="InformationRegister.ПКВ_КартыЗаказов.Attribute.Дата" id="7e971f14-36d0-44ae-9100-bb8d8819af91"/>
+			<Metadata name="InformationRegister.ПКВ_КартыЗаказов.Attribute.Пользователь" id="dbe10575-7140-418b-94bd-1c457e53beb3"/>
+			<Metadata name="InformationRegister.ПКВ_КартыЗаказов.Resource.Номинал" id="e90dad42-6747-443c-aeba-11c7deed59a8"/>
+			<Metadata name="InformationRegister.ПКВ_КартыЗаказов.Resource.НомерКарты" id="fae3577d-328e-4d6c-bff3-5bb356ffef1e"/>
 		</Metadata>
 		<Metadata name="InformationRegister.ПКВ_НезавершённыеОперации" id="dfeb3d82-9c2b-45bb-b69c-389a05647e4e" configVersion="796729433325a2e5bf9976244b0bd46f3d52552d">
 			<Metadata name="InformationRegister.ПКВ_НезавершённыеОперации.Resource.ТекстОшибки" id="0fae80a5-586e-4153-97b4-b9e62fc9008c"/>
@@ -125,8 +181,14 @@
 			<Metadata name="InformationRegister.ПКВ_НезавершённыеОперации.Resource.ДатаОшибки" id="d90a95de-707e-436e-80dd-f9c0eab63eda"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="53d23956-7830-4de3-a105-492f8e628a2d" configVersion="eea30960ffe712e63bfd62e948dde3e5049c2196"/>
-		<Metadata name="Role.ПКВ_ОсновнаяРоль" id="965bddcd-73de-4856-9dad-462284053160" configVersion="ea8990ab9ba0e44e1a8a164091de001f41ac6eeb"/>
+		<Metadata name="Role.ПКВ_Администратор" id="ed89a458-0327-4dd7-a6ac-13b873ea9e39" configVersion="e9639a4fc3012ab8ffe49310882b07dc81afb8dd"/>
+		<Metadata name="Role.ПКВ_Администратор.Rights" id="ed89a458-0327-4dd7-a6ac-13b873ea9e39.0" configVersion="ae0dac3daf6952a431d72b237a165c93b2d73975"/>
+		<Metadata name="Role.ПКВ_ОсновнаяРоль" id="965bddcd-73de-4856-9dad-462284053160" configVersion="f209b36140a08cc3ced11688f8ed105089818193"/>
+		<Metadata name="Role.ПКВ_ОсновнаяРоль.Rights" id="965bddcd-73de-4856-9dad-462284053160.0" configVersion="f21dd3bb5383a74f6b20ade2cf9f5b03c21377a5"/>
+		<Metadata name="StyleItem.ВажнаяНадписьШрифт" id="cb959cf3-ef47-45c3-84be-7f10b254e733" configVersion="a2613bbdabc72fed7b492f50b1c330b033fba5c1"/>
+		<Metadata name="StyleItem.ЗаголовкиСтрокЦветТекста" id="dac4302f-a4c6-4cbd-9672-f564e37a8058" configVersion="10297b6871579faac6ebe8c761849e0ff112ac2e"/>
 		<Metadata name="StyleItem.НедоступныеДанныеЦвет" id="26f7bcd7-3b94-4664-aa26-44e1bed852d0" configVersion="b620be534a89617d6bc69ba6fdfe82788a81018d"/>
+		<Metadata name="StyleItem.ПоясняющийТекст" id="648d0b11-efcb-4168-88ac-1a1c5efe59d7" configVersion="16dce7f5f095f0fcfb3a7e8a984064d24ee21e64"/>
 		<Metadata name="StyleItem.ТекстВторостепеннойНадписиРМК" id="f7fc5564-def2-4237-b480-37377328c5d0" configVersion="b6820a9d3f1509e1cb9f8cb36d4db273082821c8"/>
 		<Metadata name="StyleItem.ФонУправляющегоПоля" id="77322464-b217-483b-b71d-ada4f6345660" configVersion="269ad8557f74638d8366c27f1ebd62f78e77e097"/>
 		<Metadata name="StyleItem.ЦветАктивизированногоПунктаРМК" id="5dd5dbe0-18fa-4aef-875c-a77b54b81c4a" configVersion="036e3276dea70186792251db5f5193fcb5f57e1e"/>
@@ -136,6 +198,7 @@
 		<Metadata name="StyleItem.ЦветНеАктивизированногоПунктаРМК" id="267af291-5917-4059-9826-bead222f4105" configVersion="d2779b3b1e5337b35b4c516f19278ea765c25461"/>
 		<Metadata name="StyleItem.ЦветТекстаСверхЗаказаРМК" id="7765d8cf-9756-4859-8241-6fcf2179e1fe" configVersion="8272cd83af2f394296f5ffd15043faeb0f1e50ec"/>
 		<Metadata name="StyleItem.ЦветФонаРежимаКоррекцииРМК" id="878d9542-de67-4fcf-8119-bfd580271a24" configVersion="53e513964d4d95950b816b20a051fe4bad22bd91"/>
+		<Metadata name="StyleItem.ЦветШрифтаНаименованияПоля" id="a1eccbe4-5c2a-4c08-86dc-2c2d81436bf9" configVersion="d95b97026fadaee652d3bbe2f2bb986e73ddebab"/>
 		<Metadata name="StyleItem.ШрифтДекорацииОченьКрупныйРМК" id="e26ea4d1-92dc-49ae-aad2-c8597d1224c9" configVersion="486bace793766adacdb63debcc93485b7013e7b0"/>
 		<Metadata name="StyleItem.ШрифтОбычный12РМК" id="acd28a95-d515-4566-84fd-fc61fa522130" configVersion="4ef7de38e93199be30ccd0304c100b19434cc0b4"/>
 		<Metadata name="StyleItem.ШрифтОбычныйПолужирный12РМК" id="9fdcfef4-4aba-49d3-8f59-2281bac63493" configVersion="5810c1a072e665e5149eaa0aba0f4851649c0a17"/>

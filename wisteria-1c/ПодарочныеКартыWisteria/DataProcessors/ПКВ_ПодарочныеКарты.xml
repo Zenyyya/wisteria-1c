@@ -21,7 +21,7 @@
 			</Synonym>
 			<Comment/>
 			<UseStandardCommands>true</UseStandardCommands>
-			<DefaultForm>DataProcessor.ПКВ_ПодарочныеКарты.Form.ФормаРегистрацииКарты</DefaultForm>
+			<DefaultForm>DataProcessor.ПКВ_ПодарочныеКарты.Form.ФормаРегистрацииКартыНовая</DefaultForm>
 			<AuxiliaryForm/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<ExtendedPresentation/>
@@ -484,7 +484,7 @@
 					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
 				</Properties>
 			</Attribute>
-			<Form>ФормаРегистрацииКарты</Form>
+			<Form>ФормаРегистрацииКартыНовая</Form>
 		</ChildObjects>
 	</DataProcessor>
 </MetaDataObject>

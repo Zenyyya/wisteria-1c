@@ -1,5 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Подарочные карты Wisteria</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -7,18 +14,20 @@
 		<Button name="ПКВ_НезавершённыеОперации" id="11">
 			<Type>UsualButton</Type>
 			<CommandName>Form.Command.ПКВ_НезавершённыеОперации</CommandName>
+			<TextColor>#3C3489</TextColor>
+			<BackColor>#FFFFFF</BackColor>
+			<BorderColor>#AFA9EC</BorderColor>
+			<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 			<ExtendedTooltip name="ПКВ_НезавершённыеОперацииРасширеннаяПодсказка" id="12"/>
 		</Button>
 		<Button name="ОбщаяКомандаПКВ_Администрирование" id="7">
 			<Type>UsualButton</Type>
 			<CommandName>CommonCommand.ПКВ_Администрирование</CommandName>
+			<TextColor>#FFFFFF</TextColor>
+			<BackColor>#7F77DD</BackColor>
+			<BorderColor>#7F77DD</BorderColor>
+			<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 			<ExtendedTooltip name="ОбщаяКомандаПКВ_АдминистрированиеРасширеннаяПодсказка" id="8"/>
-		</Button>
-		<Button name="ПКВ_ФормаКассираАдмин" id="9">
-			<Type>UsualButton</Type>
-			<Visible>false</Visible>
-			<CommandName>Form.Command.ПКВ_ФормаКассираАдмин</CommandName>
-			<ExtendedTooltip name="ПКВ_ФормаКассираАдминРасширеннаяПодсказка" id="10"/>
 		</Button>
 	</ChildItems>
 	<Attributes/>
@@ -37,21 +46,6 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ПКВ_НезавершённыеОперации</Action>
-		</Command>
-		<Command name="ПКВ_ФормаКассираАдмин" id="2">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Панель кассира (админ)</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>ПКВ форма кассира админ</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Action>ПКВ_ОткрытьПанельКассира</Action>
 		</Command>
 		<Command name="ПКВ_Администрирование" id="4">
 			<Title>

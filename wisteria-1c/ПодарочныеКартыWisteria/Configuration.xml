@@ -53,14 +53,19 @@
 			<DefaultRoles>
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ПКВ_ОсновнаяРоль</xr:Item>
 			</DefaultRoles>
-			<Vendor/>
+			<Vendor>Евгений</Vendor>
 			<Version/>
 			<Caption/>
 			<ShortCaption/>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation/>
 			<DetailedInformation/>
-			<Copyright/>
+			<Copyright>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Евгений</v8:content>
+				</v8:item>
+			</Copyright>
 			<VendorInformationAddress/>
 			<ConfigurationInformationAddress/>
 			<InterfaceCompatibilityMode>TaxiEnableVersion8_5</InterfaceCompatibilityMode>
@@ -88,6 +93,10 @@
 			<StyleItem>ЦветГиперссылки</StyleItem>
 			<StyleItem>НедоступныеДанныеЦвет</StyleItem>
 			<StyleItem>ФонУправляющегоПоля</StyleItem>
+			<StyleItem>ЦветШрифтаНаименованияПоля</StyleItem>
+			<StyleItem>ВажнаяНадписьШрифт</StyleItem>
+			<StyleItem>ЗаголовкиСтрокЦветТекста</StyleItem>
+			<StyleItem>ПоясняющийТекст</StyleItem>
 			<CommonPicture>СтрелкаВлевоРМК</CommonPicture>
 			<CommonPicture>RUB</CommonPicture>
 			<CommonPicture>РМКОткрытьДенежныйЯщик</CommonPicture>
@@ -129,12 +138,27 @@
 			<CommonPicture>ВидимостьРазрешена</CommonPicture>
 			<CommonPicture>КонтактнаяИнформацияТелефонУНФ</CommonPicture>
 			<CommonPicture>КонтактнаяИнформацияЭлПочта</CommonPicture>
+			<CommonPicture>КОтгрузке</CommonPicture>
+			<CommonPicture>КоллекцияФлаги</CommonPicture>
+			<CommonPicture>Органайзер</CommonPicture>
+			<CommonPicture>КОплате</CommonPicture>
+			<CommonPicture>ОтправитьЭлектронноеПисьмо</CommonPicture>
+			<CommonPicture>Скачать</CommonPicture>
+			<CommonPicture>СостояниеОригиналаПервичногоДокументаОригиналНеПолучен</CommonPicture>
+			<CommonPicture>ПодчиненныеЭлементы</CommonPicture>
+			<CommonPicture>СтатусыСерийНоменклатуры</CommonPicture>
+			<CommonPicture>СостояниеЗаказа</CommonPicture>
+			<CommonPicture>СвернутьПравуюПанель</CommonPicture>
 			<Role>ПКВ_ОсновнаяРоль</Role>
+			<Role>ПКВ_Администратор</Role>
 			<CommonModule>ПКВ_ПодарочныеКартыAPI</CommonModule>
 			<CommonModule>ПКВ_КоннекторHTTP</CommonModule>
 			<CommonModule>ОбщегоНазначенияРМКПереопределяемый</CommonModule>
 			<CommonModule>ПКВ_СканированиеКлиент</CommonModule>
+			<CommonModule>ПКВ_ЦифровойВводКлиент</CommonModule>
+			<CommonModule>ПКВ_ПодарочныеКартыКлиентСервер</CommonModule>
 			<CommonModule>ПКВ_НезавершённыеОперацииСервер</CommonModule>
+			<CommonModule>ПКВ_СообщенияКлиент</CommonModule>
 			<CommonCommand>ПКВ_Администрирование</CommonCommand>
 			<CommonCommand>ПКВ_КартыWisteria</CommonCommand>
 			<Constant>ПКВ_НоминалМинимум</Constant>
@@ -144,23 +168,34 @@
 			<Constant>ПКВ_НоменклатураЭлектроннаяКарта</Constant>
 			<Constant>ПКВ_НоменклатураПластиковаяКарта</Constant>
 			<Constant>ПКВ_КлючQR</Constant>
+			<Constant>ПКВ_РазрешитьПодарок</Constant>
+			<Constant>ПКВ_РазрешитьЭлектронные</Constant>
+			<Constant>ПКВ_ХэшПароляАдминистратора</Constant>
 			<CommonForm>ПКВ_ПодарочныеКартыРаздел</CommonForm>
 			<CommonForm>ПКВ_АдминкаПодарочныхКарт</CommonForm>
-			<CommonForm>ПКВ_ФормаКассираАдмин</CommonForm>
-			<CommonForm>ПКВ_ФормаВводаКодаSMS</CommonForm>
-			<CommonForm>ПКВ_ФормаПросмотрКарты</CommonForm>
-			<CommonForm>ПКВ_ФормаСписание</CommonForm>
-			<CommonForm>ПКВ_ФормаПривязкаВладельца</CommonForm>
+			<CommonForm>ПКВ_ФормаЦифровогоВвода</CommonForm>
+			<CommonForm>ПКВ_ФормаПросмотрКартыНовая</CommonForm>
+			<CommonForm>ПКВ_ФормаСписаниеНовая</CommonForm>
+			<CommonForm>ПКВ_ФормаПривязкаВладельцаНовая</CommonForm>
 			<CommonForm>ПКВ_НезавершённыеОперации</CommonForm>
-			<CommonForm>ПКВ_ФормаВозвратНаКарты</CommonForm>
+			<CommonForm>ПКВ_ФормаВозвратНаКартыНовая</CommonForm>
+			<CommonForm>ПКВ_ФормаКартыЗаказа</CommonForm>
+			<CommonForm>ПКВ_ФормаСообщения</CommonForm>
 			<Catalog>Номенклатура</Catalog>
 			<Catalog>СпособыОплаты</Catalog>
+			<Catalog>Пользователи</Catalog>
 			<Document>ЧекККМ</Document>
 			<Document>ЧекККМВозврат</Document>
+			<Document>ЗаказПокупателя</Document>
 			<Enum>ТипыДенежныхСредств</Enum>
+			<Enum>СпособыДоставки</Enum>
+			<Enum>СервисыДоставки</Enum>
+			<Enum>ТипыДокументовЭДО</Enum>
+			<Enum>ВариантыЗавершенияЗаказа</Enum>
 			<DataProcessor>РабочееМестоКассира</DataProcessor>
 			<DataProcessor>ПКВ_ПодарочныеКарты</DataProcessor>
 			<InformationRegister>ПКВ_НезавершённыеОперации</InformationRegister>
+			<InformationRegister>ПКВ_КартыЗаказов</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

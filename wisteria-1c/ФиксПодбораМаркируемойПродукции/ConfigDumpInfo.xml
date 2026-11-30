@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
+	<ConfigVersions>
+		<Metadata name="CommonModule.ПроверкаИПодборПродукцииИСМПКлиентСервер" id="de0a0ecb-14be-41c8-bf16-93c4f4be9950" configVersion="d2ee675346256bacde856f03f3d6a3f9410daa4f"/>
+		<Metadata name="CommonModule.ПроверкаИПодборПродукцииИСМПКлиентСервер.Module" id="de0a0ecb-14be-41c8-bf16-93c4f4be9950.0" configVersion="941c70602bc21b483531878cc77e38e98682ecc4"/>
+		<Metadata name="Configuration.ФиксПодбораМаркируемойПродукции" id="6244e57e-814d-4e81-9eff-4bb584b28346" configVersion="c9adda2694513a6a7f235b09149770bd7930500b"/>
+		<Metadata name="Language.Русский" id="17c8eab9-6ca8-4200-9bc1-af53d73e6ec8" configVersion="520ee0a97fbc6c7aec6c74de7d6b9f9f68424e15"/>
+		<Metadata name="Role.ФПМП_ОсновнаяРоль" id="7614a90a-6b2d-4679-8515-5f98c4f751a0" configVersion="5630067bc6c24655058ba65472edcfaf3d8ed98f"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

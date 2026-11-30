@@ -3,8 +3,13 @@
 	<Role uuid="965bddcd-73de-4856-9dad-462284053160">
 		<Properties>
 			<Name>ПКВ_ОсновнаяРоль</Name>
-			<Synonym/>
-			<Comment/>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подарочные карты Wisteria: кассир</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment>Добавлять всем кассирам (профиль «Основные роли Wisteria»). Списание, просмотр, выпуск и возврат карт в РМК, клавиатура ввода. Без админки и настроек.</Comment>
 		</Properties>
 	</Role>
 </MetaDataObject>

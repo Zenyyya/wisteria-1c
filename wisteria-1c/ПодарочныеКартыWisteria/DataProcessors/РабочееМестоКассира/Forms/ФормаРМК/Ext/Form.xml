@@ -40,6 +40,7 @@
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="NotificationProcessing" callType="After">ПКВ_ОбработкаОповещенияПосле</Event>
+		<Event name="OnCreateAtServer" callType="After">ПКВ_ПриСозданииНаСервереПосле</Event>
 	</Events>
 	<ChildItems>
 		<UsualGroup name="ГруппаУправленияСтатическая" id="5228">
@@ -6260,23 +6261,25 @@ N руб.
 																																							<ChildItems>
 																																								<Button name="ПКВ_КнопкаВыпуск" id="80910">
 																																									<Type>UsualButton</Type>
+																																									<Height>2</Height>
+																																									<HorizontalStretch>true</HorizontalStretch>
 																																									<CommandName>Form.Command.ПКВ_КнопкаВыпуск</CommandName>
+																																									<TextColor>#FFFFFF</TextColor>
+																																									<BackColor>#7F77DD</BackColor>
+																																									<BorderColor>#7F77DD</BorderColor>
+																																									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 																																									<ExtendedTooltip name="ПКВ_КнопкаВыпускРасширеннаяПодсказка" id="80911"/>
-																																								</Button>
-																																								<Button name="ПКВ_КнопкаПривязка" id="80912">
-																																									<Type>UsualButton</Type>
-																																									<CommandName>Form.Command.ПКВ_КнопкаПривязка</CommandName>
-																																									<ExtendedTooltip name="ПКВ_КнопкаПривязкаРасширеннаяПодсказка" id="80913"/>
 																																								</Button>
 																																								<Button name="ПКВ_КнопкаПросмотр" id="80914">
 																																									<Type>UsualButton</Type>
+																																									<Height>2</Height>
+																																									<HorizontalStretch>true</HorizontalStretch>
 																																									<CommandName>Form.Command.ПКВ_КнопкаПросмотр</CommandName>
+																																									<TextColor>#3C3489</TextColor>
+																																									<BackColor>#FFFFFF</BackColor>
+																																									<BorderColor>#AFA9EC</BorderColor>
+																																									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 																																									<ExtendedTooltip name="ПКВ_КнопкаПросмотрРасширеннаяПодсказка" id="80915"/>
-																																								</Button>
-																																								<Button name="ПКВ_КнопкаСписание" id="80916">
-																																									<Type>UsualButton</Type>
-																																									<CommandName>Form.Command.ПКВ_КнопкаСписание</CommandName>
-																																									<ExtendedTooltip name="ПКВ_КнопкаСписаниеРасширеннаяПодсказка" id="80917"/>
 																																								</Button>
 																																							</ChildItems>
 																																						</UsualGroup>
@@ -10799,6 +10802,7 @@ N руб.
 																													<v8:content>Группа подсказка оплата сертификатом</v8:content>
 																												</v8:item>
 																											</Title>
+																											<ShowTitle>false</ShowTitle>
 																											<ExtendedTooltip name="ГруппаПодсказкаОплатаСертификатомРасширеннаяПодсказка" id="4463"/>
 																											<ChildItems>
 																												<LabelDecoration name="ДекорацияПодсказкаОплатаСертификатом" id="4464">
@@ -13602,6 +13606,17 @@ N руб.
 				</Column>
 			</Columns>
 		</Attribute>
+		<Attribute name="ПКВ_ОбменВключен" id="1000016">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ПКВ обмен включен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
 		<Attribute name="ПКВ_ПроверятьЛимитыВозврата" id="1000012">
 			<Title>
 				<v8:item>
@@ -13691,36 +13706,6 @@ N руб.
 				</v8:item>
 			</ToolTip>
 			<Action callType="After">ПКВ_КнопкаПросмотр</Action>
-		</Command>
-		<Command name="ПКВ_КнопкаСписание" id="1000003">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Списание с карты</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>ПКВ кнопка списание</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Action callType="After">ПКВ_КнопкаСписание</Action>
-		</Command>
-		<Command name="ПКВ_КнопкаПривязка" id="1000004">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Привязка владельца</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>ПКВ кнопка привязка</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Action callType="After">ПКВ_КнопкаПривязка</Action>
 		</Command>
 	</Commands>
 	<BaseForm version="2.21">

@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Подарочные карты</v8:content>
+		</v8:item>
+	</Title>
+	<Width>56</Width>
+	<WindowOpeningMode>LockWholeInterface</WindowOpeningMode>
+	<SaveWindowSettings>false</SaveWindowSettings>
+	<AutoTitle>false</AutoTitle>
+	<AutoURL>false</AutoURL>
+	<Customizable>false</Customizable>
+	<CommandSet>
+		<ExcludedCommand>Help</ExcludedCommand>
+	</CommandSet>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="Шапка" id="1">
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<Height>2</Height>
+			<HorizontalStretch>true</HorizontalStretch>
+			<TextColor>#3C3489</TextColor>
+			<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подарочные карты</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalAlign>Center</VerticalAlign>
+			<BackColor>#EEEDFE</BackColor>
+			<ContextMenu name="ШапкаКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="3"/>
+		</LabelDecoration>
+		<LabelDecoration name="Текст" id="4">
+			<Width>54</Width>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<HorizontalStretch>true</HorizontalStretch>
+			<TextColor>#2C2C2A</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текст</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ТекстКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ТекстРасширеннаяПодсказка" id="6"/>
+		</LabelDecoration>
+		<UsualGroup name="ГруппаКнопок" id="7">
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКнопокРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<Button name="Кнопка1" id="12">
+					<Type>UsualButton</Type>
+					<Height>2</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<CommandName>Form.Command.Кнопка1</CommandName>
+					<TextColor>#3C3489</TextColor>
+					<BackColor>#FFFFFF</BackColor>
+					<BorderColor>#AFA9EC</BorderColor>
+					<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ExtendedTooltip name="Кнопка1РасширеннаяПодсказка" id="13"/>
+				</Button>
+				<Button name="Кнопка2" id="14">
+					<Type>UsualButton</Type>
+					<Height>2</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<CommandName>Form.Command.Кнопка2</CommandName>
+					<TextColor>#3C3489</TextColor>
+					<BackColor>#FFFFFF</BackColor>
+					<BorderColor>#AFA9EC</BorderColor>
+					<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ExtendedTooltip name="Кнопка2РасширеннаяПодсказка" id="15"/>
+				</Button>
+				<Button name="Кнопка3" id="16">
+					<Type>UsualButton</Type>
+					<Height>2</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<CommandName>Form.Command.Кнопка3</CommandName>
+					<TextColor>#3C3489</TextColor>
+					<BackColor>#FFFFFF</BackColor>
+					<BorderColor>#AFA9EC</BorderColor>
+					<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ExtendedTooltip name="Кнопка3РасширеннаяПодсказка" id="17"/>
+				</Button>
+				<Button name="Кнопка4" id="18">
+					<Type>UsualButton</Type>
+					<Height>2</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<CommandName>Form.Command.Кнопка4</CommandName>
+					<TextColor>#3C3489</TextColor>
+					<BackColor>#FFFFFF</BackColor>
+					<BorderColor>#AFA9EC</BorderColor>
+					<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ExtendedTooltip name="Кнопка4РасширеннаяПодсказка" id="19"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+	<Commands>
+		<Command name="Кнопка1" id="101">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кнопка 1</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ВыбратьКнопку</Action>
+		</Command>
+		<Command name="Кнопка2" id="102">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кнопка 2</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ВыбратьКнопку</Action>
+		</Command>
+		<Command name="Кнопка3" id="103">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кнопка 3</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ВыбратьКнопку</Action>
+		</Command>
+		<Command name="Кнопка4" id="104">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кнопка 4</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ВыбратьКнопку</Action>
+		</Command>
+	</Commands>
+</Form>

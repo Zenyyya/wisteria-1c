@@ -6,7 +6,7 @@
 		<Metadata name="Catalog.Номенклатура" id="6eb6b998-3a64-4bfd-960d-3fc130a2e50e" configVersion="ad6be5335c14c986baa50d14d987ef14e79bb888"/>
 		<Metadata name="Catalog.СтруктурныеЕдиницы" id="49793a32-ffe6-484b-87b3-39543c229c43" configVersion="6056b9cdc9aa1481dbf75e89dfb83700a563e245"/>
 		<Metadata name="CommonModule.maxma_ИнтеграцияССервисомВызовСервера" id="11ecf9d6-c948-480d-a13f-27ed543bb00e" configVersion="9ec633fd110e8f1f6308b430264dd69c7500eae2"/>
-		<Metadata name="CommonModule.maxma_ИнтеграцияССервисомВызовСервера.Module" id="11ecf9d6-c948-480d-a13f-27ed543bb00e.0" configVersion="a7c9fe8c37305bf65fbde3cd22e0c2a7eb2499f8"/>
+		<Metadata name="CommonModule.maxma_ИнтеграцияССервисомВызовСервера.Module" id="11ecf9d6-c948-480d-a13f-27ed543bb00e.0" configVersion="19f0c5f4911b610b219c0d7e1fe668673129c22f"/>
 		<Metadata name="CommonModule.maxma_ИнтеграцияССервисомКлиент" id="c6aa5923-1ac3-4679-a2bf-1655f11f6184" configVersion="a3328d31139892d36cfdf2f6e0d4ba63905df6a2"/>
 		<Metadata name="CommonModule.maxma_ИнтеграцияССервисомКлиент.Module" id="c6aa5923-1ac3-4679-a2bf-1655f11f6184.0" configVersion="5eedd7403726be75bcd794985eddf56a6ae74f15"/>
 		<Metadata name="CommonModule.maxma_ИнтеграцияССервисомКлиентСервер" id="4e463989-86fe-47ed-a177-5ed811086598" configVersion="19a9a4e9287f869cfecfa05022d33bf1d28810a8"/>
