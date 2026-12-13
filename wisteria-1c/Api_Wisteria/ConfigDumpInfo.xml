@@ -108,7 +108,7 @@
 		<Metadata name="CommonModule.APIW_АРМСервер" id="5475c57d-8a25-4ab6-a962-48db0401880f" configVersion="38936b752a6a6fb45ba45c939e6a2cc019a79f20"/>
 		<Metadata name="CommonModule.APIW_АРМСервер.Module" id="5475c57d-8a25-4ab6-a962-48db0401880f.0" configVersion="3d0e62c17e163631ae35a05e939f85951f1efc5b"/>
 		<Metadata name="CommonModule.APIW_ОбщийМодульСервер" id="5e812785-8584-41ad-9790-7e3d87ab1152" configVersion="760390d1153635f94b428f2dc1e30447abcb6bb3"/>
-		<Metadata name="CommonModule.APIW_ОбщийМодульСервер.Module" id="5e812785-8584-41ad-9790-7e3d87ab1152.0" configVersion="85bc6462f26c435925b67c136a9f617d308e01cc"/>
+		<Metadata name="CommonModule.APIW_ОбщийМодульСервер.Module" id="5e812785-8584-41ad-9790-7e3d87ab1152.0" configVersion="294cc4601a25c72ab92ed72fdd1b9234e7b6cb3f"/>
 		<Metadata name="CommonModule.КоннекторHTTP" id="84ee1ffb-f62c-4795-906e-63edd411e18f" configVersion="ce467a786bf4a7b53d84b266cd9bcd0bd33fac11"/>
 		<Metadata name="CommonModule.КоннекторHTTP.Module" id="84ee1ffb-f62c-4795-906e-63edd411e18f.0" configVersion="12feff8cce76cdedfe5a95c6994032944b0243a9"/>
 		<Metadata name="CommonPicture.APIW_ОбщаяКартинка1" id="93cfbcff-55be-4558-9d1d-045f6d9d417a" configVersion="1743efa69ad47c4df1d6de9723337648a1db7b9e"/>
