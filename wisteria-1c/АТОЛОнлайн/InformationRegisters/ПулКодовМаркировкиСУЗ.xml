@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<InformationRegister uuid="9eb8ce2b-cd22-4c66-a392-4251b61e0b8d">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ПулКодовМаркировкиСУЗ" category="Record">
+				<xr:TypeId>f2862b63-f273-4cfb-a020-afaf806d3e9a</xr:TypeId>
+				<xr:ValueId>66d4022f-5b98-4815-9a64-2f9b7949f1f9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ПулКодовМаркировкиСУЗ" category="Manager">
+				<xr:TypeId>4b7745bc-a2f2-49b0-a249-829c069614ac</xr:TypeId>
+				<xr:ValueId>66c59dd4-2570-40ae-8c57-d9d28c25778a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ПулКодовМаркировкиСУЗ" category="Selection">
+				<xr:TypeId>cc39ca83-7149-4d8d-98a8-aa86aae1082e</xr:TypeId>
+				<xr:ValueId>b1224947-4ae1-46d3-b2a1-c6993f7232fc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ПулКодовМаркировкиСУЗ" category="List">
+				<xr:TypeId>d8971b88-056a-4f3e-9f06-fb87c5bdd7fd</xr:TypeId>
+				<xr:ValueId>4e4afa52-9a4e-4339-8cf8-50f26ecd7b5c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ПулКодовМаркировкиСУЗ" category="RecordSet">
+				<xr:TypeId>9633b3c2-9d7a-4b04-a747-28873a03c187</xr:TypeId>
+				<xr:ValueId>10139c49-0f5b-4609-a84a-41cc1a39f775</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ПулКодовМаркировкиСУЗ" category="RecordKey">
+				<xr:TypeId>7a460f19-d33a-4e6f-a565-d9c005af144e</xr:TypeId>
+				<xr:ValueId>7729de53-61f3-41b6-830f-23da81d48627</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ПулКодовМаркировкиСУЗ" category="RecordManager">
+				<xr:TypeId>c8186de4-a75d-4c65-8a3e-ec3a6975f1a0</xr:TypeId>
+				<xr:ValueId>30622c00-cc07-4053-9087-d3d61cd7634e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПулКодовМаркировкиСУЗ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>64081e4f-b72e-44e1-b5c2-b18ec45e3e89</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="b5e4ff72-a38d-4dca-8e95-0fa9b46ecce2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПолныйКодМаркировки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4bdc93f0-ec29-4130-8f30-d3ca6ab7b511</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>200</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Dimension uuid="e1f7588e-27a9-4349-adf4-2bc8087c3cee">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодМаркировки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5263a008-f908-4c0f-98ee-8931bcf4b186</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>200</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

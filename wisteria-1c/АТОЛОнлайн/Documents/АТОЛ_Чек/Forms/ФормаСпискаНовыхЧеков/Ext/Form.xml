@@ -1,0 +1,596 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Чеки к отправке</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаОтправитьЧеки" id="23">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ОтправитьЧеки</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
+				<ExtendedTooltip name="ФормаОтправитьЧекиРасширеннаяПодсказка" id="24"/>
+			</Button>
+			<Button name="ФормаОтмена" id="31">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Отмена</CommandName>
+				<ExtendedTooltip name="ФормаОтменаРасширеннаяПодсказка" id="32"/>
+			</Button>
+			<Button name="ФормаИзменитьКонтактнуюИнформацию" id="83">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ИзменитьКонтактнуюИнформацию</CommandName>
+				<ExtendedTooltip name="ФормаИзменитьКонтактнуюИнформациюРасширеннаяПодсказка" id="84"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаПочтаТелефонКлиента" id="65">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа почта телефон клиента</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа почта телефон клиента</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>HorizontalIfPossible</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПочтаТелефонКлиентаРасширеннаяПодсказка" id="66"/>
+		</UsualGroup>
+		<Table name="Список" id="1">
+			<RowSelectionMode>Cell</RowSelectionMode>
+			<Footer>true</Footer>
+			<EnableStartDrag>true</EnableStartDrag>
+			<DataPath>Список</DataPath>
+			<CommandSet>
+				<ExcludedCommand>Copy</ExcludedCommand>
+				<ExcludedCommand>Create</ExcludedCommand>
+			</CommandSet>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnActivateRow">СписокПриАктивизацииСтроки</Event>
+				<Event name="OnGetDataAtServer">СписокПриПолученииДанныхНаСервере</Event>
+			</Events>
+			<ChildItems>
+				<ColumnGroup name="Отправка" id="81">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отправка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отправка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="ОтправкаРасширеннаяПодсказка" id="82"/>
+					<ChildItems>
+						<PictureField name="СписокОтправлен" id="36">
+							<DataPath>Список.Отправлен</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ValuesPicture>
+								<xr:Ref>CommonPicture.АТОЛ_ОформлениеЗнакФлажок</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</ValuesPicture>
+							<ContextMenu name="СписокОтправленКонтекстноеМеню" id="37"/>
+							<ExtendedTooltip name="СписокОтправленРасширеннаяПодсказка" id="38"/>
+						</PictureField>
+						<LabelField name="ДатаОтправки" id="14">
+							<DataPath>Список.ДатаОтправки</DataPath>
+							<HorizontalAlign>Left</HorizontalAlign>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>11</MaxWidth>
+							<ContextMenu name="ДатаОтправкиКонтекстноеМеню" id="15"/>
+							<ExtendedTooltip name="ДатаОтправкиРасширеннаяПодсказка" id="16"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="Ошибки" id="79">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ошибки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ошибки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ОшибкиРасширеннаяПодсказка" id="80"/>
+					<ChildItems>
+						<PictureField name="СписокОшибкаВЧеке" id="45">
+							<DataPath>Список.ОшибкаВЧеке</DataPath>
+							<ValuesPicture>
+								<xr:Ref>CommonPicture.АТОЛ_ОформлениеЗнакВоcклицательныйЗнак</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</ValuesPicture>
+							<ContextMenu name="СписокОшибкаВЧекеКонтекстноеМеню" id="46"/>
+							<ExtendedTooltip name="СписокОшибкаВЧекеРасширеннаяПодсказка" id="47"/>
+						</PictureField>
+						<PictureField name="СписокОшибкаОтправки" id="39">
+							<DataPath>Список.ОшибкаОтправки</DataPath>
+							<ValuesPicture>
+								<xr:Ref>CommonPicture.АТОЛ_ОформлениеЗнакКрест</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</ValuesPicture>
+							<ContextMenu name="СписокОшибкаОтправкиКонтекстноеМеню" id="40"/>
+							<ExtendedTooltip name="СписокОшибкаОтправкиРасширеннаяПодсказка" id="41"/>
+						</PictureField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ПочтаТелефонКлиента" id="73">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Почта телефон клиента</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Почта телефон клиента</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ПочтаТелефонКлиентаРасширеннаяПодсказка" id="74"/>
+					<ChildItems>
+						<LabelField name="ПочтаКлиента" id="67">
+							<DataPath>Список.ПочтаКлиента</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>17</MaxWidth>
+							<ContextMenu name="ПочтаКлиентаКонтекстноеМеню" id="68"/>
+							<ExtendedTooltip name="ПочтаКлиентаРасширеннаяПодсказка" id="69"/>
+						</LabelField>
+						<LabelField name="ТелефонКлиента" id="70">
+							<DataPath>Список.ТелефонКлиента</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>17</MaxWidth>
+							<ContextMenu name="ТелефонКлиентаКонтекстноеМеню" id="71"/>
+							<ExtendedTooltip name="ТелефонКлиентаРасширеннаяПодсказка" id="72"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="Суммы" id="77">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Суммы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Суммы</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СуммыРасширеннаяПодсказка" id="78"/>
+					<ChildItems>
+						<LabelField name="СписокСуммаЧека" id="25">
+							<DataPath>Список.СуммаЧека</DataPath>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>11</MaxWidth>
+							<ContextMenu name="СписокСуммаЧекаКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="СписокСуммаЧекаРасширеннаяПодсказка" id="27"/>
+						</LabelField>
+						<LabelField name="СписокСуммаПлатежаПоДокументу" id="33">
+							<DataPath>Список.СуммаПлатежаПоДокументу</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сумма платежа</v8:content>
+								</v8:item>
+							</Title>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>11</MaxWidth>
+							<ContextMenu name="СписокСуммаПлатежаПоДокументуКонтекстноеМеню" id="34"/>
+							<ExtendedTooltip name="СписокСуммаПлатежаПоДокументуРасширеннаяПодсказка" id="35"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ПризнакРасчетаСсылка" id="75">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Признак расчета ссылка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Признак расчета ссылка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ПризнакРасчетаСсылкаРасширеннаяПодсказка" id="76"/>
+					<ChildItems>
+						<LabelField name="СписокПризнакСпособаРасчета" id="28">
+							<DataPath>Список.ПризнакСпособаРасчета</DataPath>
+							<ContextMenu name="СписокПризнакСпособаРасчетаКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="СписокПризнакСпособаРасчетаРасширеннаяПодсказка" id="30"/>
+						</LabelField>
+						<LabelField name="Ссылка" id="20">
+							<DataPath>Список.Ссылка</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Чек</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="СсылкаКонтекстноеМеню" id="21"/>
+							<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="22"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+				<CheckBoxField name="СписокУспешно" id="42">
+					<DataPath>Список.Успешно</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="СписокУспешноКонтекстноеМеню" id="43"/>
+					<ExtendedTooltip name="СписокУспешноРасширеннаяПодсказка" id="44"/>
+				</CheckBoxField>
+				<LabelField name="НеОтправлятьЧекиСПредупреждениями" id="51">
+					<DataPath>Список.НеОтправлятьЧекиСПредупреждениями</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="НеОтправлятьЧекиСПредупреждениямиКонтекстноеМеню" id="52"/>
+					<ExtendedTooltip name="НеОтправлятьЧекиСПредупреждениямиРасширеннаяПодсказка" id="53"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="ГруппаДокумент" id="54">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основание чека</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа документ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>HorizontalIfPossible</Group>
+			<Behavior>Collapsible</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаДокументРасширеннаяПодсказка" id="55"/>
+			<ChildItems>
+				<LabelField name="Документ" id="56">
+					<Hiperlink>true</Hiperlink>
+					<ContextMenu name="ДокументКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ДокументРасширеннаяПодсказка" id="58"/>
+				</LabelField>
+				<LabelField name="СуммаДокумента" id="59">
+					<DataPath>СуммаДокумента</DataPath>
+					<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="СуммаДокументаРасширеннаяПодсказка" id="61"/>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
+		<LabelField name="СписокСсылкаДляПроверкиЧека" id="48">
+			<DataPath>Items.Список.CurrentData.СсылкаДляПроверкиЧека</DataPath>
+			<Hiperlink>true</Hiperlink>
+			<ContextMenu name="СписокСсылкаДляПроверкиЧекаКонтекстноеМеню" id="49"/>
+			<ExtendedTooltip name="СписокСсылкаДляПроверкиЧекаРасширеннаяПодсказка" id="50"/>
+			<Events>
+				<Event name="Click">СписокСсылкаДляПроверкиЧекаНажатие</Event>
+			</Events>
+		</LabelField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>Список.НеОтправлятьЧекиСПредупреждениями</Field>
+				<Field>Список.Отправлен</Field>
+				<Field>Список.ОшибкаВЧеке</Field>
+				<Field>Список.ОшибкаОтправки</Field>
+				<Field>Список.Ссылка</Field>
+				<Field>Список.Успешно</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	СУММА(АТОЛ_ЧекПлатежи.СуммаПлатежа) КАК СуммаПлатежаПоДокументу,
+	АТОЛ_ЧекПлатежи.Ссылка КАК Ссылка
+ПОМЕСТИТЬ ВТ_Платежи
+ИЗ
+	Документ.АТОЛ_Чек.Платежи КАК АТОЛ_ЧекПлатежи
+ГДЕ
+	АТОЛ_ЧекПлатежи.ДокументОплаты = &amp;Документ
+
+СГРУППИРОВАТЬ ПО
+	АТОЛ_ЧекПлатежи.Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	МАКСИМУМ(ВЫБОР
+			КОГДА АТОЛ_ЧекПредупреждения.Ссылка ЕСТЬ NULL
+				ТОГДА ЛОЖЬ
+			ИНАЧЕ ИСТИНА
+		КОНЕЦ) КАК ОшибкаВЧеке,
+	АТОЛ_ЧекПредупреждения.Ссылка КАК Ссылка
+ПОМЕСТИТЬ ВТ_Предупреждения
+ИЗ
+	Документ.АТОЛ_Чек.Предупреждения КАК АТОЛ_ЧекПредупреждения
+
+СГРУППИРОВАТЬ ПО
+	АТОЛ_ЧекПредупреждения.Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.Зарегистрирован, ЛОЖЬ) КАК Успешно,
+	АТОЛ_ОтправленныеЧеки.ДатаОтправки КАК ДатаОтправки,
+	АТОЛ_Чек.Ссылка КАК Ссылка,
+	АТОЛ_Чек.ПризнакСпособаРасчета КАК ПризнакСпособаРасчета,
+	АТОЛ_Чек.СуммаДокументаСНДС КАК СуммаЧека,
+	ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.Зарегистрирован, ЛОЖЬ)
+		И НЕ ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.ЕстьОшибки, ЛОЖЬ) КАК Отправлен,
+	СУММА(АТОЛ_ЧекПлатежи.СуммаПлатежаПоДокументу) КАК СуммаПлатежаПоДокументу,
+	ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.ЕстьОшибки, ЛОЖЬ) КАК ОшибкаОтправки,
+	ВЫБОР
+		КОГДА АТОЛ_ЧекПредупреждения.Ссылка ЕСТЬ NULL
+			ТОГДА ЛОЖЬ
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ КАК ОшибкаВЧеке,
+	АТОЛ_ОтправленныеЧеки.СсылкаДляПроверкиЧека КАК СсылкаДляПроверкиЧека,
+	АТОЛ_Чек.Документ КАК Документ,
+	ЕСТЬNULL(АТОЛ_ЗначенияПараметровПодключения.Значение, ЛОЖЬ) КАК НеОтправлятьЧекиСПредупреждениями,
+	АТОЛ_Чек.ПочтаКлиента КАК ПочтаКлиента,
+	АТОЛ_Чек.ТелефонКлиента КАК ТелефонКлиента
+ИЗ
+	Документ.АТОЛ_Чек КАК АТОЛ_Чек
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Платежи КАК АТОЛ_ЧекПлатежи
+		ПО АТОЛ_Чек.Ссылка = АТОЛ_ЧекПлатежи.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Предупреждения КАК АТОЛ_ЧекПредупреждения
+		ПО АТОЛ_Чек.Ссылка = АТОЛ_ЧекПредупреждения.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.АТОЛ_ОтправленныеЧеки КАК АТОЛ_ОтправленныеЧеки
+		ПО АТОЛ_Чек.Ссылка = АТОЛ_ОтправленныеЧеки.Чек
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.АТОЛ_ЗначенияПараметровПодключения КАК АТОЛ_ЗначенияПараметровПодключения
+		ПО АТОЛ_Чек.Организация = АТОЛ_ЗначенияПараметровПодключения.Организация
+			И (АТОЛ_ЗначенияПараметровПодключения.Параметр = ЗНАЧЕНИЕ(Перечисление.АТОЛ_ВидыЗначенийПараметров.НеОтправлятьЧекиСПредупреждениями))
+ГДЕ
+	&amp;УсловиеПоДокументу
+
+СГРУППИРОВАТЬ ПО
+	АТОЛ_ОтправленныеЧеки.ДатаОтправки,
+	АТОЛ_Чек.Ссылка,
+	ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.Зарегистрирован, ЛОЖЬ),
+	АТОЛ_Чек.ПризнакСпособаРасчета,
+	АТОЛ_Чек.СуммаДокументаСНДС,
+	ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.Зарегистрирован, ЛОЖЬ)
+		И НЕ ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.ЕстьОшибки, ЛОЖЬ),
+	ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.ЕстьОшибки, ЛОЖЬ),
+	ВЫБОР
+		КОГДА АТОЛ_ЧекПредупреждения.Ссылка ЕСТЬ NULL
+			ТОГДА ЛОЖЬ
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ,
+	АТОЛ_ОтправленныеЧеки.СсылкаДляПроверкиЧека,
+	ЕСТЬNULL(АТОЛ_ЗначенияПараметровПодключения.Значение, ЛОЖЬ),
+	АТОЛ_Чек.Документ</QueryText>
+				<MainTable>Document.АТОЛ_Чек</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:item>
+							<dcsset:selection>
+								<dcsset:item>
+									<dcsset:field>СуммаЧека</dcsset:field>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:field>СуммаПлатежаПоДокументу</dcsset:field>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:filter/>
+							<dcsset:appearance>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>Формат</dcscor:parameter>
+									<dcscor:value xsi:type="xs:string">ЧДЦ=2</dcscor:value>
+								</dcscor:item>
+							</dcsset:appearance>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="СуммаДокумента" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма документа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Закрытие" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрытие</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗакрыватьПринудительно" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрывать принудительно</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТелефонКлиентаТекущаяСтрока" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Телефон клиента текущая строка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПочтаКлиентаТекущаяСтрока" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Почта клиента текущая строка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОтправитьЧеки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить чеки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить чеки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтправитьЧеки</Action>
+		</Command>
+		<Command name="Отмена" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отмена</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отмена</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Отмена</Action>
+		</Command>
+		<Command name="ИзменитьКонтактнуюИнформацию" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить КИ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить контактную информацию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИзменитьКонтактнуюИнформациюНажатие</Action>
+		</Command>
+	</Commands>
+</Form>

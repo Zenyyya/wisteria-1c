@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Document uuid="3a139a06-dcc7-48d5-8f86-b05477dbc792">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.Взаимозачет" category="Object">
+				<xr:TypeId>90e4d664-8acb-4438-9b97-5347b785ddbb</xr:TypeId>
+				<xr:ValueId>655a6b08-33ef-4a68-b783-2a991e3d61ef</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.Взаимозачет" category="Ref">
+				<xr:TypeId>42cd43b6-b65d-45d3-a0d2-1090890b03bf</xr:TypeId>
+				<xr:ValueId>f23fe350-824d-4762-b3a6-dd07728b6579</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.Взаимозачет" category="Selection">
+				<xr:TypeId>5bed5dcc-47ab-4792-a6a9-d63f766573be</xr:TypeId>
+				<xr:ValueId>471f76a3-c8aa-4abe-ab7d-a764e684f18b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.Взаимозачет" category="List">
+				<xr:TypeId>8589d2d3-b12e-4bfe-a672-5a9963e62635</xr:TypeId>
+				<xr:ValueId>500a8e24-d6bd-4062-857c-c3b29a4771ec</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.Взаимозачет" category="Manager">
+				<xr:TypeId>5e3be19a-ddc9-46a4-9743-7298ab0d72e4</xr:TypeId>
+				<xr:ValueId>22ec3117-aca1-458c-a4bf-3970fddbf2d7</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>Взаимозачет</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>6f2fdd80-5c01-4f1e-9992-abaf187051eb</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

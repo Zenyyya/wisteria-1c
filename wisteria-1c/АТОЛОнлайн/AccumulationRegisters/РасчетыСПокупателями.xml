@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AccumulationRegister uuid="8ca3dc71-b973-4470-a80a-468d69aead83">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.РасчетыСПокупателями" category="Record">
+				<xr:TypeId>826c1079-06fc-4062-8ecb-ed0f042b4a7b</xr:TypeId>
+				<xr:ValueId>8baa6efe-d166-47b0-9a6a-ab210ba47767</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.РасчетыСПокупателями" category="Manager">
+				<xr:TypeId>dc55896d-5fa8-42ee-ab99-996edc83dba6</xr:TypeId>
+				<xr:ValueId>4174912b-ed95-4ef5-9d30-dcd97a883a26</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.РасчетыСПокупателями" category="Selection">
+				<xr:TypeId>dc39c17c-eac7-4404-a456-609f03e93dce</xr:TypeId>
+				<xr:ValueId>cdad3dd8-d1a6-4fb5-ae0e-831f67de082c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.РасчетыСПокупателями" category="List">
+				<xr:TypeId>f2631ad7-0cb4-4327-bf7f-36be6fe0979f</xr:TypeId>
+				<xr:ValueId>4590bbca-abcc-4d32-8f24-020084188228</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.РасчетыСПокупателями" category="RecordSet">
+				<xr:TypeId>641c6f49-0ea0-493c-9da3-493f2a5dfa85</xr:TypeId>
+				<xr:ValueId>0c2df58e-babc-465a-ad9c-173d21823efb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.РасчетыСПокупателями" category="RecordKey">
+				<xr:TypeId>0f27b49f-2f01-4421-a675-bc09f70d32b7</xr:TypeId>
+				<xr:ValueId>ab72b863-c1f3-4d63-80b1-1f8aef5cbb13</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>РасчетыСПокупателями</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>8fa5dae7-0bd0-4362-b9f3-80866a2bb0b1</ExtendedConfigurationObject>
+			<RegisterType>Balance</RegisterType>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="5d1f6097-456c-4c4a-bb5f-5ba0729cd8b9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сумма</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b121c25c-ddaa-4835-a1cd-51cfddb51170</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="a8e0cde3-edc6-4ba6-a8fe-9299d6bc6f9c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>c825def0-9136-41a1-a33a-b877c44ec4d7</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="2d1cb71d-e947-48b5-a4e6-9b7ce60f3330">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТипРасчетов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8f5384ed-6393-4285-8903-6273db97174b</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ТипыРасчетов</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="b4f4feb2-60e2-4606-b14f-7da25b0578cf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Документ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>49af6afe-e751-4760-bd15-682ca925c22f</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="3079448d-effe-4744-a200-5f35de5f0cb7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Заказ</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>114ac521-19b0-47a3-84f3-d17bd179a6b1</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

@@ -1,0 +1,239 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Организация" id="7">
+			<DataPath>Запись.Организация</DataPath>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<CheckBoxField name="ИспользоватьТолькоДляАванса" id="4">
+			<DataPath>Запись.ИспользоватьТолькоДляАванса</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<ContextMenu name="ИспользоватьТолькоДляАвансаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ИспользоватьТолькоДляАвансаРасширеннаяПодсказка" id="6"/>
+			<Events>
+				<Event name="OnChange">ИспользоватьТолькоДляАвансаПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<UsualGroup name="ГруппаНоменклатура" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номенклатура</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номенклатура</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНоменклатураРасширеннаяПодсказка" id="29"/>
+			<ChildItems>
+				<InputField name="Номенклатура" id="1">
+					<DataPath>Запись.Номенклатура</DataPath>
+					<ContextMenu name="НоменклатураКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="3"/>
+					<Events>
+						<Event name="OnChange">НоменклатураПриИзменении</Event>
+					</Events>
+				</InputField>
+				<LabelDecoration name="ДекорацияЕслиПустаяНоменклатура" id="25">
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка будет применена для всех оставшихся номенклатур, по котором нет персональных настроек</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДекорацияЕслиПустаяНоменклатураКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ДекорацияЕслиПустаяНоменклатураРасширеннаяПодсказка" id="27"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ПризнакАгентаПоПредметуРасчета" id="13">
+			<DataPath>Запись.ПризнакАгентаПоПредметуРасчета</DataPath>
+			<ContextMenu name="ПризнакАгентаПоПредметуРасчетаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ПризнакАгентаПоПредметуРасчетаРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<UsualGroup name="ГруппаАтрибутыПоставщика" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Атрибуты поставщика</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Атрибуты поставщика</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ExtendedTooltip name="ГруппаАтрибутыПоставщикаРасширеннаяПодсказка" id="31"/>
+			<ChildItems>
+				<InputField name="Поставщик" id="10">
+					<DataPath>Запись.Поставщик</DataPath>
+					<ContextMenu name="ПоставщикКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ПоставщикРасширеннаяПодсказка" id="12"/>
+					<Events>
+						<Event name="OnChange">ПоставщикПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="НаименованиеПоставщика" id="16">
+					<DataPath>Запись.НаименованиеПоставщика</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование поставщика для чека (1225)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НаименованиеПоставщикаКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="НаименованиеПоставщикаРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<InputField name="ИННПоставщика" id="19">
+					<DataPath>Запись.ИННПоставщика</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИНН поставщика для чека (1226)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ИННПоставщикаКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="ИННПоставщикаРасширеннаяПодсказка" id="21"/>
+				</InputField>
+				<InputField name="ТелефонПоставщика" id="22">
+					<DataPath>Запись.ТелефонПоставщика</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Телефон поставщика для чека (1171)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ТелефонПоставщикаКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ТелефонПоставщикаРасширеннаяПодсказка" id="24"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаАтрибутыПлатежногоАгента" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Атрибуты платежного агента</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Атрибуты платежного агента</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ExtendedTooltip name="ГруппаАтрибутыПлатежногоАгентаРасширеннаяПодсказка" id="33"/>
+			<ChildItems>
+				<InputField name="ТелефонПлатежногоАгента" id="34">
+					<DataPath>Запись.ТелефонПлатежногоАгента</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТелефонПлатежногоАгентаКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ТелефонПлатежногоАгентаРасширеннаяПодсказка" id="36"/>
+				</InputField>
+				<InputField name="ОперацияБанковскогоПлатежногоАгента" id="37">
+					<DataPath>Запись.ОперацияБанковскогоПлатежногоАгента</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОперацияБанковскогоПлатежногоАгентаКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ОперацияБанковскогоПлатежногоАгентаРасширеннаяПодсказка" id="39"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаАтрибутыОператораПеревода" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Атрибуты оператора перевода</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Атрибуты оператора перевода</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ExtendedTooltip name="ГруппаАтрибутыОператораПереводаРасширеннаяПодсказка" id="41"/>
+			<ChildItems>
+				<InputField name="НаименованиеОператораПеревода" id="42">
+					<DataPath>Запись.НаименованиеОператораПеревода</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="НаименованиеОператораПереводаКонтекстноеМеню" id="43"/>
+					<ExtendedTooltip name="НаименованиеОператораПереводаРасширеннаяПодсказка" id="44"/>
+				</InputField>
+				<InputField name="ИННОператораПеревода" id="48">
+					<DataPath>Запись.ИННОператораПеревода</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИННОператораПереводаКонтекстноеМеню" id="49"/>
+					<ExtendedTooltip name="ИННОператораПереводаРасширеннаяПодсказка" id="50"/>
+				</InputField>
+				<InputField name="АдресОператораПеревода" id="45">
+					<DataPath>Запись.АдресОператораПеревода</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="АдресОператораПереводаКонтекстноеМеню" id="46"/>
+					<ExtendedTooltip name="АдресОператораПереводаРасширеннаяПодсказка" id="47"/>
+				</InputField>
+				<InputField name="ТелефонОператораПеревода" id="51">
+					<DataPath>Запись.ТелефонОператораПеревода</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТелефонОператораПереводаКонтекстноеМеню" id="52"/>
+					<ExtendedTooltip name="ТелефонОператораПереводаРасширеннаяПодсказка" id="53"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаАтрибутыОператораПоПриемуПлатежей" id="54">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Атрибуты оператора по приему платежей</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Атрибуты оператора по приему платежей</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ExtendedTooltip name="ГруппаАтрибутыОператораПоПриемуПлатежейРасширеннаяПодсказка" id="55"/>
+			<ChildItems>
+				<InputField name="ТелефонОператораПоПриемуПлатежей" id="56">
+					<DataPath>Запись.ТелефонОператораПоПриемуПлатежей</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТелефонОператораПоПриемуПлатежейКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ТелефонОператораПоПриемуПлатежейРасширеннаяПодсказка" id="58"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.АТОЛ_ДанныеПоПоставщикамДляЗаполненияЧека</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

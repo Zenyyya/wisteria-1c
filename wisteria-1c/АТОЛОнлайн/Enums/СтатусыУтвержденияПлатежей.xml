@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="2e6a997a-b33c-4a54-938b-62e7495089b2">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СтатусыУтвержденияПлатежей" category="Ref">
+				<xr:TypeId>311dae78-5a9f-46b9-b813-898aef9df660</xr:TypeId>
+				<xr:ValueId>23a4bb8a-a627-49a3-9021-c11e747b056d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СтатусыУтвержденияПлатежей" category="Manager">
+				<xr:TypeId>55ab23cd-0536-44c9-bd01-201adcbd0eac</xr:TypeId>
+				<xr:ValueId>462ebe48-93aa-44fd-b19e-ee85be45ec24</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СтатусыУтвержденияПлатежей" category="List">
+				<xr:TypeId>f8b9006b-c553-496f-8fa9-d881754b20a2</xr:TypeId>
+				<xr:ValueId>1d304abb-44b4-4190-a692-74723fda7c49</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатусыУтвержденияПлатежей</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>9612b90f-4096-4829-a824-819d69d504ea</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="b6adf57f-79e7-4ca1-87e1-141c4cafd176">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Утвержден</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e5fc0b53-3924-47cf-b154-a001b06ce0e3</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

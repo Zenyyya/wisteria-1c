@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Document uuid="d2e8139e-8978-4145-a907-ee51436d3206">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ОперацияПоПлатежнымКартам" category="Object">
+				<xr:TypeId>ea06e024-4a04-4d86-b6ca-133f61b8af15</xr:TypeId>
+				<xr:ValueId>ae4e6750-fb26-4ab5-8588-0a5f59dbf1c9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ОперацияПоПлатежнымКартам" category="Ref">
+				<xr:TypeId>b840e1d3-4b3b-4f0f-a9f7-3d338a115232</xr:TypeId>
+				<xr:ValueId>f584d88f-ddc0-44db-bbf7-669159507eeb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ОперацияПоПлатежнымКартам" category="Selection">
+				<xr:TypeId>4f5ff24c-7059-42f1-bbc0-225f2e22bb81</xr:TypeId>
+				<xr:ValueId>ae45abab-6929-4391-98da-c500657c1f4b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ОперацияПоПлатежнымКартам" category="List">
+				<xr:TypeId>97987250-b917-49ef-84f6-812ae5785c99</xr:TypeId>
+				<xr:ValueId>084a9dbd-c294-42bc-ab7c-074479a87c0f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ОперацияПоПлатежнымКартам" category="Manager">
+				<xr:TypeId>58f08b8e-1a20-49b5-9e10-f30fd487f316</xr:TypeId>
+				<xr:ValueId>e4054dde-48d3-498d-9e3d-8784e7a795cf</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОперацияПоПлатежнымКартам</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b57d8ff4-fd9e-4f2f-b0cf-762d593b7c40</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

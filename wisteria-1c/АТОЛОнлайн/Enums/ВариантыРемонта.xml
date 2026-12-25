@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="7e34978b-bb2e-4a61-90d3-aa8b39d082f5">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВариантыРемонта" category="Ref">
+				<xr:TypeId>1fe6c3e1-8f22-4f21-b596-749d13a6de1d</xr:TypeId>
+				<xr:ValueId>508a4be7-9bdb-4882-afac-7bd61844db6f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВариантыРемонта" category="Manager">
+				<xr:TypeId>95448a47-6371-456f-9c88-5b13a17afb5e</xr:TypeId>
+				<xr:ValueId>7625dd67-b141-4585-ad85-6bd9f52a01f8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВариантыРемонта" category="List">
+				<xr:TypeId>d1cf41a7-e7c2-4580-8563-812a7cc7cf07</xr:TypeId>
+				<xr:ValueId>8b9786be-27d4-4f0d-8202-a1d0bc518e9c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВариантыРемонта</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>419a7051-750e-43b3-8e9f-1c2bc332f8be</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="1857584d-e584-4a3c-bcf6-6930d3553e81">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НашаМастерскаяМногоэтапныйРемонт</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>30dffbff-37dc-40af-8b46-192c28c46d05</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

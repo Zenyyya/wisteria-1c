@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="412dd114-cc86-4e78-affb-9670ec19ecdd">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыСтавокНДС" category="Ref">
+				<xr:TypeId>088351a6-93a4-41e2-b059-e92cee830b2f</xr:TypeId>
+				<xr:ValueId>5a400889-fbdb-4eed-906d-fe159e96afb3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыСтавокНДС" category="Manager">
+				<xr:TypeId>9c1efff2-6513-4e74-a19a-5325b9093992</xr:TypeId>
+				<xr:ValueId>7c3c5642-2986-49fc-9343-b279a6baf29b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыСтавокНДС" category="List">
+				<xr:TypeId>438cf550-0855-46cb-9466-7f8890463866</xr:TypeId>
+				<xr:ValueId>04733b43-e237-48c0-bc28-9a9f2b3312be</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыСтавокНДС</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>db6b7850-6f6d-42fe-9240-139b8a5ae8b3</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="a4907bbf-a2d5-448f-88a5-05b6ab05db6f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>БезНДС</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f8803692-c520-4f12-8cbc-effcbea0ddf3</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="9325bc98-a2cf-41b1-ad5f-0e1655a12946">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Нулевая</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b068c70b-1533-42af-b91f-ab07ad0cb56e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

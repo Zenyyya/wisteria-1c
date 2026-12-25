@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="4b360ab7-fd7c-49e8-a289-589d3e2a5a84">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВидыОперацийПоступлениеВКассу" category="Ref">
+				<xr:TypeId>3c89d32c-95c3-4ff7-a689-3d34547d8bbe</xr:TypeId>
+				<xr:ValueId>180d15e2-ded4-442a-8fee-cff4c480117e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВидыОперацийПоступлениеВКассу" category="Manager">
+				<xr:TypeId>261f55a0-57ef-4a77-8649-6c5db4755398</xr:TypeId>
+				<xr:ValueId>ed218f6f-4bfc-402e-9d45-26055b0b4738</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВидыОперацийПоступлениеВКассу" category="List">
+				<xr:TypeId>5a39ace0-83eb-4124-8417-57a8cde0cb52</xr:TypeId>
+				<xr:ValueId>a91cd5e8-0e31-479f-ab06-29b8b5b40be8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВидыОперацийПоступлениеВКассу</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>25829906-6c09-473f-a092-06ca8b8386f8</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="ac778627-3bb0-41d6-9520-1591e9b6a587">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОтПокупателя</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0f958f30-50f7-4e8e-8cdd-6872fc042074</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="32b27f9d-ea44-4a53-adc5-c505c5410509">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Прочее</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>223d883c-0f66-4d8b-a429-6834d3d1029b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="742c9d7b-b774-4e63-a3c5-d76275c9c471">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОтПоставщика</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e248f85a-9944-4953-b48b-43b0ac1f86d0</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

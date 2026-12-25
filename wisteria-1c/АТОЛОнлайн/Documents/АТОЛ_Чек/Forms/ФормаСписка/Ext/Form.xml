@@ -1,0 +1,452 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Popup name="ГруппаСоздатьДокумент" id="61">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Создать</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа создать документ</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ГруппаСоздатьДокументРасширеннаяПодсказка" id="62"/>
+				<ChildItems>
+					<Button name="СоздатьSell" id="63">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.СоздатьSell</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Приход</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="СоздатьSellРасширеннаяПодсказка" id="64"/>
+					</Button>
+					<Button name="СоздатьSell_refund" id="65">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.СоздатьSell_refund</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Возврат прихода</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="СоздатьSell_refundРасширеннаяПодсказка" id="66"/>
+					</Button>
+					<Button name="СоздатьSell_correction" id="67">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.СоздатьSell_correction</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Чек коррекции</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="СоздатьSell_correctionРасширеннаяПодсказка" id="68"/>
+					</Button>
+					<Button name="СоздатьBuy" id="69">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.СоздатьBuy</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Расход</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="СоздатьBuyРасширеннаяПодсказка" id="70"/>
+					</Button>
+					<Button name="СоздатьBuy_refund" id="71">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.СоздатьBuy_refund</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Возврат расхода</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="СоздатьBuy_refundРасширеннаяПодсказка" id="72"/>
+					</Button>
+				</ChildItems>
+			</Popup>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>WeakSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="2"/>
+		</UsualGroup>
+		<Table name="Список" id="3">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<RowSelectionMode>Cell</RowSelectionMode>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="4"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="5">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="6"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="7">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="8"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="10">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="13">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<PictureField name="Отправлен" id="40">
+					<DataPath>Список.Отправлен</DataPath>
+					<ValuesPicture>
+						<xr:Ref>CommonPicture.АТОЛ_ОформлениеЗнакФлажок</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</ValuesPicture>
+					<ContextMenu name="ОтправленКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="ОтправленРасширеннаяПодсказка" id="42"/>
+				</PictureField>
+				<PictureField name="ОшибкаВЧеке" id="52">
+					<DataPath>Список.ОшибкаВЧеке</DataPath>
+					<ValuesPicture>
+						<xr:Ref>CommonPicture.АТОЛ_ОформлениеЗнакВоcклицательныйЗнак</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</ValuesPicture>
+					<ContextMenu name="ОшибкаВЧекеКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="ОшибкаВЧекеРасширеннаяПодсказка" id="54"/>
+				</PictureField>
+				<PictureField name="ОшибкаОтправки" id="43">
+					<DataPath>Список.ОшибкаОтправки</DataPath>
+					<ValuesPicture>
+						<xr:Ref>CommonPicture.АТОЛ_ОформлениеЗнакКрест</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</ValuesPicture>
+					<ContextMenu name="ОшибкаОтправкиКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ОшибкаОтправкиРасширеннаяПодсказка" id="45"/>
+				</PictureField>
+				<LabelField name="Дата" id="16">
+					<DataPath>Список.Date</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="18"/>
+				</LabelField>
+				<LabelField name="Номер" id="19">
+					<DataPath>Список.Номер</DataPath>
+					<ContextMenu name="НомерКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="21"/>
+				</LabelField>
+				<LabelField name="ВидОперации" id="55">
+					<DataPath>Список.ВидОперации</DataPath>
+					<ContextMenu name="ВидОперацииКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="ВидОперацииРасширеннаяПодсказка" id="57"/>
+				</LabelField>
+				<LabelField name="Документ" id="22">
+					<DataPath>Список.Документ</DataPath>
+					<ContextMenu name="ДокументКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ДокументРасширеннаяПодсказка" id="24"/>
+				</LabelField>
+				<LabelField name="Организация" id="58">
+					<DataPath>Список.Организация</DataPath>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="59"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="60"/>
+				</LabelField>
+				<LabelField name="Контрагент" id="25">
+					<DataPath>Список.Контрагент</DataPath>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="27"/>
+				</LabelField>
+				<LabelField name="СуммаДокументаСНДС" id="28">
+					<DataPath>Список.СуммаДокументаСНДС</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма чека</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СуммаДокументаСНДСКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="СуммаДокументаСНДСРасширеннаяПодсказка" id="30"/>
+				</LabelField>
+				<LabelField name="СистемаНалогообложения" id="49">
+					<DataPath>Список.СистемаНалогообложения</DataPath>
+					<ContextMenu name="СистемаНалогообложенияКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="СистемаНалогообложенияРасширеннаяПодсказка" id="51"/>
+				</LabelField>
+				<LabelField name="ПризнакСпособаРасчета" id="46">
+					<DataPath>Список.ПризнакСпособаРасчета</DataPath>
+					<ContextMenu name="ПризнакСпособаРасчетаКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="ПризнакСпособаРасчетаРасширеннаяПодсказка" id="48"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+		<LabelField name="СсылкаДляПроверкиЧека" id="37">
+			<DataPath>Items.Список.CurrentData.СсылкаДляПроверкиЧека</DataPath>
+			<Hiperlink>true</Hiperlink>
+			<ContextMenu name="СсылкаДляПроверкиЧекаКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="СсылкаДляПроверкиЧекаРасширеннаяПодсказка" id="39"/>
+			<Events>
+				<Event name="Click">СсылкаДляПроверкиЧекаНажатие</Event>
+			</Events>
+		</LabelField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	СУММА(АТОЛ_ЧекПлатежи.СуммаПлатежа) КАК СуммаПлатежаПоДокументу,
+	АТОЛ_ЧекПлатежи.Ссылка КАК Ссылка
+ПОМЕСТИТЬ ВТ_Платежи
+ИЗ
+	Документ.АТОЛ_Чек.Платежи КАК АТОЛ_ЧекПлатежи
+
+СГРУППИРОВАТЬ ПО
+	АТОЛ_ЧекПлатежи.Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	МАКСИМУМ(ВЫБОР
+			КОГДА АТОЛ_ЧекПредупреждения.Ссылка ЕСТЬ NULL
+				ТОГДА ЛОЖЬ
+			ИНАЧЕ ИСТИНА
+		КОНЕЦ) КАК ОшибкаВЧеке,
+	АТОЛ_ЧекПредупреждения.Ссылка КАК Ссылка
+ПОМЕСТИТЬ ВТ_Предупреждения
+ИЗ
+	Документ.АТОЛ_Чек.Предупреждения КАК АТОЛ_ЧекПредупреждения
+
+СГРУППИРОВАТЬ ПО
+	АТОЛ_ЧекПредупреждения.Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.Зарегистрирован, ЛОЖЬ) КАК Успешно,
+	АТОЛ_ОтправленныеЧеки.ДатаОтправки КАК ДатаОтправки,
+	АТОЛ_Чек.Ссылка КАК Ссылка,
+	АТОЛ_Чек.ПризнакСпособаРасчета КАК ПризнакСпособаРасчета,
+	АТОЛ_Чек.СуммаДокументаСНДС КАК СуммаЧека,
+	ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.Зарегистрирован, ЛОЖЬ)
+		И НЕ ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.ЕстьОшибки, ЛОЖЬ) КАК Отправлен,
+	ЕСТЬNULL(АТОЛ_ЧекПлатежи.СуммаПлатежаПоДокументу, 0) КАК СуммаПлатежаПоДокументу,
+	ЕСТЬNULL(АТОЛ_ОтправленныеЧеки.ЕстьОшибки, ЛОЖЬ) КАК ОшибкаОтправки,
+	ВЫБОР
+		КОГДА АТОЛ_ЧекПредупреждения.Ссылка ЕСТЬ NULL
+			ТОГДА ЛОЖЬ
+		ИНАЧЕ ИСТИНА
+	КОНЕЦ КАК ОшибкаВЧеке,
+	АТОЛ_ОтправленныеЧеки.СсылкаДляПроверкиЧека КАК СсылкаДляПроверкиЧека,
+	АТОЛ_Чек.Товары.(
+		Ссылка КАК Ссылка,
+		НомерСтроки КАК НомерСтроки,
+		Номенклатура КАК Номенклатура,
+		Содержание КАК Содержание,
+		Количество КАК Количество,
+		Сумма КАК Сумма,
+		СтавкаНДС КАК СтавкаНДС,
+		СуммаНДС КАК СуммаНДС,
+		Цена КАК Цена,
+		ПризнакПредметаРасчета КАК ПризнакПредметаРасчета,
+		ПризнакСпособаРасчета КАК ПризнакСпособаРасчета,
+		КодМаркировки КАК КодМаркировки,
+		СуммаСНДС КАК СуммаСНДС
+	) КАК Товары,
+	АТОЛ_Чек.Платежи.(
+		Ссылка КАК Ссылка,
+		НомерСтроки КАК НомерСтроки,
+		СуммаПлатежа КАК СуммаПлатежа,
+		ВидОплаты КАК ВидОплаты,
+		ДокументОплаты КАК ДокументОплаты
+	) КАК Платежи,
+	АТОЛ_Чек.Предупреждения.(
+		Ссылка КАК Ссылка,
+		НомерСтроки КАК НомерСтроки,
+		Текст КАК Текст,
+		Приоритет КАК Приоритет
+	) КАК Предупреждения,
+	АТОЛ_Чек.ИННКонтрагента КАК ИННКонтрагента,
+	АТОЛ_Чек.НаименованиеКонтрагента КАК НаименованиеКонтрагента,
+	АТОЛ_Чек.URLДляОтвета КАК URLДляОтвета,
+	АТОЛ_Чек.СуммаДокументаСНДС КАК СуммаДокументаСНДС,
+	АТОЛ_Чек.СуммаВключаетНДС КАК СуммаВключаетНДС,
+	АТОЛ_Чек.СуммаПрочее КАК СуммаПрочее,
+	АТОЛ_Чек.СуммаКредита КАК СуммаКредита,
+	АТОЛ_Чек.СуммаАвансаПредоплаты КАК СуммаАвансаПредоплаты,
+	АТОЛ_Чек.СуммаНаличными КАК СуммаНаличными,
+	АТОЛ_Чек.СуммаБезналичными КАК СуммаБезналичными,
+	АТОЛ_Чек.СуммаДокумента КАК СуммаДокумента,
+	АТОЛ_Чек.ФормулировкаАвансовогоПлатежа КАК ФормулировкаАвансовогоПлатежа,
+	АТОЛ_Чек.СсылкаДляПроверки КАК СсылкаДляПроверки,
+	АТОЛ_Чек.Документ КАК Документ,
+	АТОЛ_Чек.Контрагент КАК Контрагент,
+	АТОЛ_Чек.СистемаНалогообложения КАК СистемаНалогообложения,
+	АТОЛ_Чек.ИдентификаторДокумента КАК ИдентификаторДокумента,
+	АТОЛ_Чек.ПочтаОрганизации КАК ПочтаОрганизации,
+	АТОЛ_Чек.ПочтаКлиента КАК ПочтаКлиента,
+	АТОЛ_Чек.ПлатежныйАдрес КАК ПлатежныйАдрес,
+	АТОЛ_Чек.Организация КАК Организация,
+	АТОЛ_Чек.Проведен КАК Проведен,
+	АТОЛ_Чек.Номер КАК Номер,
+	АТОЛ_Чек.ПометкаУдаления КАК ПометкаУдаления,
+	АТОЛ_Чек.ВидОперации КАК ВидОперации
+ИЗ
+	Документ.АТОЛ_Чек КАК АТОЛ_Чек
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Платежи КАК АТОЛ_ЧекПлатежи
+		ПО АТОЛ_Чек.Ссылка = АТОЛ_ЧекПлатежи.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Предупреждения КАК АТОЛ_ЧекПредупреждения
+		ПО АТОЛ_Чек.Ссылка = АТОЛ_ЧекПредупреждения.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.АТОЛ_ОтправленныеЧеки КАК АТОЛ_ОтправленныеЧеки
+		ПО АТОЛ_Чек.Ссылка = АТОЛ_ОтправленныеЧеки.Чек</QueryText>
+				<MainTable>Document.АТОЛ_Чек</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СоздатьSell" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать sell</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать sell</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьДокумент</Action>
+		</Command>
+		<Command name="СоздатьSell_refund" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать sell refund</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать sell refund</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьДокумент</Action>
+		</Command>
+		<Command name="СоздатьSell_correction" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать sell correction</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать sell correction</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьДокумент</Action>
+		</Command>
+		<Command name="СоздатьBuy" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать buy</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать buy</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьДокумент</Action>
+		</Command>
+		<Command name="СоздатьBuy_refund" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать buy refund</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать buy refund</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьДокумент</Action>
+		</Command>
+	</Commands>
+</Form>

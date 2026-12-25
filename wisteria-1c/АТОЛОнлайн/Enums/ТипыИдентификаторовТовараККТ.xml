@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="ba96fdf3-b11e-44e5-be28-8d41d1b509b0">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ТипыИдентификаторовТовараККТ" category="Ref">
+				<xr:TypeId>8f62a595-f727-47ba-96d1-8d7dbdce9e21</xr:TypeId>
+				<xr:ValueId>7ab9e061-22c0-493d-8dd2-5cc89a269547</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ТипыИдентификаторовТовараККТ" category="Manager">
+				<xr:TypeId>d1fdd175-1733-4910-bb06-87e72f3a2cb2</xr:TypeId>
+				<xr:ValueId>44a8181c-f501-485d-bf26-d93c4ca16720</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ТипыИдентификаторовТовараККТ" category="List">
+				<xr:TypeId>10568ca1-c0d7-462b-8514-3881650b7556</xr:TypeId>
+				<xr:ValueId>2ba61efb-ef6d-44df-a6b0-34291a83b9fd</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТипыИдентификаторовТовараККТ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f22ba0a5-829b-490d-99ca-5f026e8bc65a</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="97410779-b79b-4085-a891-8f652ba50d80">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодТовараВФорматеDataMatrixGS1</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6b55dc03-4d6a-432e-8da6-1cb0cf31cdfc</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="48e25825-4123-46ff-878e-82d3cd1c1a51">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодТовараВФорматеEAN8</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6c360f3d-6412-4fc7-bbd7-b5641592194e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="e779a4c0-6db2-4304-88f1-b3d5a6d0e0bb">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодТовараВФорматеEAN13</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>425ffdf0-9604-41e4-a697-15792405b5d0</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a18d7913-eaef-473c-82c8-2139f5b64e07">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодТовараВФорматеITF14</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4324beac-84c6-4c20-b6fd-47b280162fb0</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="0c6c0468-52dc-49d4-954c-cf81f9b088f0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИзделияИзНатуральногоМеха</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>383dd6c1-4710-4c44-83eb-5384b43a9171</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="3cb263e1-5142-4583-abf3-477a224b409f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодТовараВФорматеЕГАИС2</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7fabe24c-f45d-4cc6-aad4-441d244e28e1</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="15f60983-358c-4cb9-88fa-1e0305b7d4df">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КодТовараВФорматеЕГАИС3</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f960cb91-fdcc-43c2-82fe-ac93d58a4edc</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>
